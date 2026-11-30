@@ -1,0 +1,56 @@
+# Spark standalone cluster for Part A: one master, two workers and a history
+# server. Kafka joins this file in branch a/streaming. Part C's main
+# docker-compose.yml includes this file; until it exists, run this one alone:
+#   docker compose -f compose/spark-kafka.yml up -d --build
+# Relative paths below are relative to this compose/ folder.
+
+x-spark: &spark
+  build:
+    context: .
+    dockerfile: Dockerfile.spark
+  image: lastcall-spark:3.5.9
+  volumes:
+    - ..:/opt/app:ro      # the repo, read-only: job code lives in /opt/app/<folder>
+    - ../data:/data       # inputs and outputs (gitignored)
+
+services:
+  spark-master:
+    <<: *spark
+    hostname: spark-master
+    command: bash -c "mkdir -p /data/spark-events && exec /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master"
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+    ports:
+      - "8080:8080"             # master UI: workers and applications
+      - "4040-4042:4040-4042"   # UI of a job while it runs (the driver runs here)
+
+  spark-worker-1:
+    <<: *spark
+    hostname: spark-worker-1
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment: &worker-env
+      SPARK_WORKER_CORES: "3"
+      SPARK_WORKER_MEMORY: 2g
+      SPARK_DAEMON_MEMORY: 512m
+    ports:
+      - "18081:8081"            # worker UI (8081 is often taken by Airflow)
+    depends_on: [spark-master]
+
+  spark-worker-2:
+    <<: *spark
+    hostname: spark-worker-2
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment: *worker-env
+    ports:
+      - "18082:8081"
+    depends_on: [spark-master]
+
+  spark-history:
+    <<: *spark
+    hostname: spark-history
+    command: bash -c "mkdir -p /data/spark-events && exec /opt/spark/bin/spark-class org.apache.spark.deploy.history.HistoryServer"
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+    ports:
+      - "18080:18080"           # finished jobs, for screenshots
+    depends_on: [spark-master]

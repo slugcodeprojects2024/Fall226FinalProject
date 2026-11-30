@@ -1,0 +1,9 @@
+# Python packages inside the Spark image, on the driver and every executor.
+# The image runs Python 3.10. PySpark 3.5 is safest with pandas 2, numpy 1
+# and pyarrow below 18. Part B adds its training packages here by PR.
+# Edit this file, then regenerate the pinned list from the repo root:
+#   uv pip compile compose/requirements-spark.in --python-version 3.10 --universal -o compose/requirements-spark.txt
+pandas>=2.0,<2.3
+numpy<2
+pyarrow>=12,<18
+mlflow-skinny
