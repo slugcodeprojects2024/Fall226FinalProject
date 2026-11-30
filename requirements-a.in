@@ -1,0 +1,11 @@
+# Part A local tools: downloads, zone mapping, data quality, charts.
+# Spark jobs run inside the Docker cluster, not in this environment.
+# Edit this file, then regenerate the pinned list:
+#   uv pip compile requirements-a.in -o requirements-a.txt
+pyarrow
+pandas
+geopandas
+shapely
+mlflow
+requests
+matplotlib

@@ -1,0 +1,20 @@
+# Data never goes into git; Part A shares outputs through the team Drive folder
+data/
+*.parquet
+
+# MLflow, Spark and Python leftovers
+mlruns/
+mlartifacts/
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+.env
+
+# OS
+.DS_Store
