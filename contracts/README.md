@@ -42,7 +42,9 @@ The exact thresholds are set by Part A on Monday and recorded in `gold/nightlife
 
 All three are null for yellow, null when one of their times is missing, and null when negative or over 60 minutes. The trip itself is kept; only that wait column is blanked. `on_scene_ts` is the TLC field `on_scene_datetime`, renamed.
 
-**Percentiles** (`_p10`, `_p50`, `_p90`) come from Spark's `percentile_approx`, so they are close approximations.
+**Percentiles** (`_p10`, `_p50`, `_p90`):
+- In `route_hour_prices` they are exact. Each is an actual value from the cell (nearest rank), not an interpolation between two values.
+- In the wait tables they come from Spark's `percentile_approx`, accurate to within about 0.1%, because those groups hold up to millions of trips each.
 
 **Trips that are filtered out:**
 - pickups outside the file's month
@@ -63,6 +65,8 @@ All three are null for yellow, null when one of their times is missing, and null
    - Key: `pu_zone`, `night_type`, `request_hour`, `year_quarter`, `mode`, `wav_request`
    - Values: `trips`, `wait_p50`, `wait_p90`, `arrival_p50`, `boarding_p50`, `wav_match_rate`
    - Uber and Lyft only. Lyft trips with a WAV request are left out, because their request times are unreliable (see PLAN.md, "Wait-time check"). For maps and the UI.
+   - `trips` counts trips with a valid wait (between 0 and 60 minutes). `night_type` and `request_hour` follow the request time.
+   - `arrival_p50` and `boarding_p50` are null where on-scene times are missing (Lyft regular trips in June 2024).
 5. **`gold/group_hour_waits`**: the same columns as `zone_hour_waits`, with `zone_group` in place of `pu_zone`, computed from all trips in each group. Q1's group comparisons use this table, never combined zone medians.
 6. **`silver/night_trips`**: every trip that starts in a `nightlife` zone between 10 pm and 5 am, on every night of the week, all months. Same columns as `silver/trips_sample`. B uses it for Q2, C for Q3.
 7. **`silver/trips_sample`**:
