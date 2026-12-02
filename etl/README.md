@@ -8,6 +8,7 @@ Spark batch jobs that build the silver and gold tables in [contracts/README.md](
 | `nightlife_zones.py` | Your machine (`.venv`) | Liquor licenses + zone shapefile + `gold/pickup_hour_totals` → `gold/nightlife_zones` and [contracts/zone_groups.md](../contracts/zone_groups.md) |
 | `print_schema.py` | Your machine (`.venv`) | Reads the output Parquet files → `contracts/schema_<month>.md` |
 | `cluster_smoke_test.py` | Spark cluster | Checks the cluster end to end (see `compose/README.md`) |
+| `run_all.sh` | Your machine | Runs the three steps below for every quarter from 2024-Q1 to 2026-Q3, one quarter at a time. Resume with `etl/run_all.sh <quarter> 2026-Q3` |
 
 ## Order for a new month range
 
