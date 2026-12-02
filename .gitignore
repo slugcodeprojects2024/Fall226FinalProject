@@ -22,3 +22,4 @@ data/
 mlruns/
 train.log
 nohup.out
+*.zip
