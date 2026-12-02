@@ -176,14 +176,14 @@ def style(ax):
 
 
 def end_labels(ax, ends, y_range):
-    """Direct labels at the right end of each line, nudged apart so they do not overlap."""
+    """Direct labels just right of each line's last point, nudged apart so they do not overlap."""
     gap = y_range * 0.075
     placed = []
-    for y, text, color in sorted(ends, key=lambda e: e[0]):
+    for x, y, text, color in sorted(ends, key=lambda e: e[1]):
         pos = max(y, placed[-1] + gap) if placed else y
         placed.append(pos)
-        ax.annotate(text, xy=(len(NIGHT_HOURS) - 1, y), xytext=(len(NIGHT_HOURS) - 0.8, pos),
-                    fontsize=8.5, color=INK, va="center", annotation_clip=False)
+        ax.annotate(text, xy=(x, y), xytext=(x + 0.25, pos), fontsize=8.5, color=INK, va="center",
+                    annotation_clip=False)
 
 
 SERIES = [
@@ -195,6 +195,7 @@ SERIES = [
 
 def gap_chart(summary: pd.DataFrame, column: str, title: str, path: Path, quarters: list[str]):
     fig, axes = plt.subplots(1, 2, figsize=(12.5, 4.8), sharey=True, facecolor="white")
+    span = f"quarter {quarters[0]}" if quarters[0] == quarters[-1] else f"quarters {quarters[0]} to {quarters[-1]}"
     lo = min(0.0, summary[column].min()) if len(summary) else 0.0
     hi = max(0.0, summary[column].max()) if len(summary) else 1.0
     pad = max(0.5, (hi - lo) * 0.12)
@@ -216,7 +217,7 @@ def gap_chart(summary: pd.DataFrame, column: str, title: str, path: Path, quarte
                 thin_seen = thin_seen or is_thin
             last = d[column].dropna()
             if len(last):
-                ends.append((float(last.iloc[-1]), short, color))
+                ends.append((NIGHT_HOURS.index(int(last.index[-1])), float(last.iloc[-1]), short, color))
             else:
                 missing.add(label)
         ax.axhline(0, color=INK_SOFT, linewidth=1, linestyle=(0, (4, 3)))
@@ -236,7 +237,7 @@ def gap_chart(summary: pd.DataFrame, column: str, title: str, path: Path, quarte
         notes.append(f"{label}: no hour has a route with 5 or more cab and app trips, so nothing is drawn.")
     fig.text(0.01, 0.012, "  ".join(notes), fontsize=8, color=INK_SOFT)
     fig.suptitle(title, x=0.01, ha="left", fontsize=11.5, color=INK)
-    fig.text(0.01, 0.905, f"Rider cost without tip, distance adjusted, by hour of pickup, quarters {quarters[0]} to {quarters[-1]}. "
+    fig.text(0.01, 0.905, f"Rider cost without tip, distance adjusted, by hour of pickup, {span}. "
              "Above 0 the cab is cheaper, below 0 the app is cheaper.",
              fontsize=8.5, color=INK_SOFT)
     fig.tight_layout(rect=(0, 0.1, 1, 0.9))
