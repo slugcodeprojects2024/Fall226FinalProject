@@ -30,8 +30,9 @@ The exact thresholds are set by Part A on Monday and recorded in `gold/nightlife
 **Money columns** (dollars):
 - `base_passenger_fare`: the ride-hail base fare, before taxes, tolls and fees. Null for yellow.
 - `rider_cost_ex_tip`: what the rider paid, without the tip.
-  - Yellow: `fare_amount + extra + mta_tax + tolls_amount + improvement_surcharge + congestion_surcharge + Airport_fee + cbd_congestion_fee`
+  - Yellow: `total_amount - tip_amount`. `total_amount` is the TLC's total charged to the rider: fare, `extra`, MTA tax, tolls, improvement surcharge, congestion surcharge, airport fee and, from 2025, the CBD fee. Adding those columns up instead counts some fees twice, because VendorID 1 also puts the congestion surcharge, airport fee and CBD fee inside `extra`.
   - Ride-hail: `base_passenger_fare + tolls + bcf + sales_tax + congestion_surcharge + airport_fee + cbd_congestion_fee`
+  - A fee column that is missing (`cbd_congestion_fee` before 2025) or empty counts as 0. A missing `total_amount` or `base_passenger_fare` drops the trip.
 - `tip`: tip amount. Cash tips in cabs aren't recorded.
 - `driver_pay`: the ride-hail driver's pay, not counting tolls or tips. Null for yellow.
 
