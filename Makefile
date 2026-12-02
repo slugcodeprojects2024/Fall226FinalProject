@@ -12,7 +12,8 @@ PY      ?= .venv/bin/python
 DATA    ?= data
 START   ?= 2024-01
 END     ?= 2024-06
-SUBMIT   = docker compose exec spark-master /opt/spark/bin/spark-submit
+CLUSTER  = docker compose -f compose/spark-kafka.yml
+SUBMIT   = $(CLUSTER) exec spark-master /opt/spark/bin/spark-submit
 
 .PHONY: up down cluster pipeline train insights stream check logs ps
 
@@ -21,7 +22,8 @@ up:
 	@echo "UI http://localhost:8501   API docs http://localhost:8000/docs   MLflow http://localhost:5000"
 
 cluster:
-	docker compose up -d --build spark-master spark-worker-1 spark-worker-2 spark-history
+	@[ -f compose/spark-kafka.yml ] || { echo "compose/spark-kafka.yml is missing. It comes from Part A's branch a/spark-cluster."; exit 1; }
+	$(CLUSTER) up -d --build spark-master spark-worker-1 spark-worker-2 spark-history
 
 # Part A's steps, in order. The batch job runs twice: the first run writes the totals the zone
 # picker needs, the second tags every trip with its zone group and writes night_trips.
@@ -59,3 +61,4 @@ logs:
 
 down:
 	docker compose down
+	@[ -f compose/spark-kafka.yml ] && $(CLUSTER) down || true
