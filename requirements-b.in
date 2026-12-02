@@ -1,0 +1,12 @@
+# Part B local tools: model training, evaluation and the Q2 analysis.
+# Tested on Python 3.13 (3.11 or newer should work).
+# Edit this file, then regenerate the pinned list:
+#   uv pip compile requirements-b.in -o requirements-b.txt
+pandas
+numpy
+pyarrow
+xgboost
+mlflow
+matplotlib
+geopandas
+shapely
