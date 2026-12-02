@@ -1,0 +1,8 @@
+# Pinned to the versions the models were trained and tested with (requirements-b.txt).
+fastapi==0.165.0
+uvicorn==0.55.0
+mlflow==3.18.0
+xgboost==3.4.1
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
