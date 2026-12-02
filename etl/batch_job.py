@@ -146,11 +146,11 @@ def read_rideshare(spark: SparkSession, path: str, ym: str) -> DataFrame:
 
 def read_yellow(spark: SparkSession, path: str, ym: str) -> DataFrame:
     df = spark.read.parquet(path)
-    rider_cost = sum(
-        (money(df, c) for c in ("fare_amount", "extra", "mta_tax", "tolls_amount", "improvement_surcharge",
-                                "congestion_surcharge", "airport_fee", "cbd_congestion_fee")),
-        F.lit(0.0),
-    )
+    # The TLC's own total charged to the rider, minus the tip. Adding up the fee columns
+    # instead double-counts: VendorID 1 already puts the congestion surcharge, airport fee
+    # and (from 2025) the CBD fee inside `extra` as well as in their own columns.
+    # A missing total_amount leaves the cost null, so clean() drops the trip.
+    rider_cost = F.col("total_amount").cast("double") - money(df, "tip_amount")
     no_ts, no_num, no_flag = (F.lit(None).cast(t) for t in ("timestamp_ntz", "double", "boolean"))
     return df.select(
         F.lit("yellow").alias("mode"),
