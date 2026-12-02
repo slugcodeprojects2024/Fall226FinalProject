@@ -1,0 +1,10 @@
+# Spark image for the cluster in spark-kafka.yml (Part A). Part B's training
+# jobs run on it too, so their Python packages go in requirements-spark.in.
+FROM apache/spark:3.5.9-python3
+
+USER root
+COPY requirements-spark.txt /tmp/requirements-spark.txt
+RUN python3 -m pip install --no-cache-dir -r /tmp/requirements-spark.txt \
+ && mkdir -p /opt/spark/conf
+COPY spark-defaults.conf /opt/spark/conf/spark-defaults.conf
+USER spark

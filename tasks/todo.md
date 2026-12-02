@@ -12,8 +12,8 @@ The reasons, contracts, requirements check and schedule are in [PLAN.md](../PLAN
 ## Part A: Data processing (owner: Rahil)
 
 Sunday
-- [ ] Repo skeleton: `.gitignore` (data/, mlruns/, .env), `contracts/`, README stub, folders for each part
-- [ ] Spark cluster in `compose/spark-kafka.yml`: one master, two workers (`apache/spark:3.5.9-python3`)
+- [x] Repo skeleton: `.gitignore` (data/, mlruns/, .env), `contracts/`, README stub, folders for each part
+- [x] Spark cluster in `compose/spark-kafka.yml`: one master, two workers (`apache/spark:3.5.9-python3`)
 - [ ] Download the liquor licenses and the taxi zone shapefile
 - [ ] Download script: a range of months, in batches, deletes raw files once processed
 - [ ] Batch Spark job → `gold/route_hour_prices` (with `fare_p50`), `gold/pickup_hour_totals`, `gold/zone_hour_waits`, `gold/group_hour_waits`, `silver/trips_sample` (with `base_passenger_fare` and `on_scene_ts`); waits bucketed by request hour; logs size and rows per month and the run itself to MLflow
