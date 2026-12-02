@@ -17,8 +17,9 @@ Method, as in PLAN.md:
   * The wheelchair gap uses Uber only, because Lyft's wheelchair request times are unreliable.
   * Regular rides are the rides without a wheelchair request. Wheelchair requests are rare,
     so any group and hour with too few of them is not drawn.
-  * The share of wheelchair requests matched with an accessible car is only drawn with --wav-match,
-    because the gold table reports exactly 100% in every cell. Check that with Part A before using it.
+  * There is no chart of the share of wheelchair requests matched with an accessible car. The TLC files
+    only hold completed trips, so a request that never got an accessible car is not in them and the
+    rate is 100% by construction. The wheelchair gap is shown through waits instead.
   * Quarters are combined with a trips-weighted average of each quarter's group median.
     This approximates the median over all four quarters, because Part A stores medians per
     quarter, not raw waits. The per-quarter numbers are in q1_wait_by_hour_quarter.csv.
@@ -39,7 +40,7 @@ NIGHT_HOURS = [22, 23, 0, 1, 2, 3, 4]  # 10 pm to 5 am, in this order on the cha
 HOUR_LABEL = {22: "10 pm", 23: "11 pm", 0: "12 am", 1: "1 am", 2: "2 am", 3: "3 am", 4: "4 am"}
 MIN_TRIPS = 200  # a group and hour with fewer regular rides is not drawn
 MIN_WAV_TRIPS = 100  # a group and hour with fewer wheelchair requests is not drawn
-METRICS = ["wait_p50", "wait_p90", "arrival_p50", "boarding_p50", "wav_match_rate"]
+METRICS = ["wait_p50", "wait_p90", "arrival_p50", "boarding_p50"]
 
 INK, INK_SOFT, GRID = "#191919", "#666666", "#e6e6e6"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"  # same slots as the Q2 and Q3 charts
@@ -170,9 +171,6 @@ def main():
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--quarters", nargs="+", default=None, help="default: the last 4 quarters available")
     ap.add_argument("--out", default=str(Path(__file__).parent / "out"))
-    ap.add_argument("--wav-match", action="store_true",
-                    help="also draw the share of wheelchair requests matched with an accessible car. Off by default: "
-                         "the gold table currently reports exactly 100% in every cell, which needs checking with Part A first.")
     args = ap.parse_args()
     data = Path(args.data_dir)
     available = quarters_available(data)
@@ -222,24 +220,12 @@ def main():
     nf["value"] = nf["wait_p50"].where(nf["trips"] >= np.where(nf["wav_request"], MIN_WAV_TRIPS, MIN_TRIPS))
     gap_panel = ("Wait: wheelchair requests and other rides, nightlife zones, Fri/Sat nights",
                  nf[["key", "request_hour", "value"]].rename(columns={"request_hour": "hour"}))
-    wav = uber[uber["wav_request"]]
-    match_panel = ("Wheelchair requests that got an accessible car, by group", long_for(wav, "wav_match_rate", MIN_WAV_TRIPS))
-    # the two panels use different series and scales, so they are drawn as two single-panel charts
     panel_chart([gap_panel], [("wav", "Wheelchair request", "Wheelchair request", ORANGE),
                               ("regular", "Other rides", "Other rides", BLUE)],
                 "Is the wheelchair gap wider at closing time? Median wait, Uber",
                 f"Minutes from request to pickup, by hour of request, {span}. Uber only.",
                 "Wait, minutes", out / "q1_uber_wheelchair_wait.png",
                 f"Hours with fewer than {MIN_WAV_TRIPS} wheelchair requests are not drawn.")
-    match_png = out / "q1_uber_wheelchair_match.png"
-    if args.wav_match:
-        panel_chart([match_panel], series,
-                    "Do wheelchair requests get an accessible car? Share matched, Uber",
-                    f"Share of wheelchair requests that ended in an accessible car, by hour of request, {span}.",
-                    "Share matched", match_png,
-                    f"Hours with fewer than {MIN_WAV_TRIPS} wheelchair requests are not drawn.", percent=True)
-    elif match_png.exists():
-        match_png.unlink()
 
     # console summary
     def peak(mode: str, group: str, night: str):
