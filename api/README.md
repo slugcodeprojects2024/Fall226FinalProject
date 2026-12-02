@@ -10,10 +10,11 @@
 ## Run it
 
 1. Have the models: `data/models/` with the four folders from `python ml/export_models.py --data-dir data` (see `ml/README.md`). Also have `data/gold/nightlife_zones` so the zone lists fill.
-2. Make sure `compose/spark-kafka.yml` is in your checkout (merge Part A's branch `a/spark-cluster` first), because `docker-compose.yml` includes it.
-3. `make up`, then open http://localhost:8501.
-4. `make insights` writes the charts the Q1, Q2 and Q3 pages show. Reload the page to see them.
-5. `make down` stops everything.
+2. `make up`, then open http://localhost:8501.
+3. `make insights` writes the charts the Q1, Q2 and Q3 pages show. Reload the page to see them.
+4. `make down` stops everything.
+
+`make up` does not need Part A's Spark file. The Spark and Kafka services live in `compose/spark-kafka.yml` and start only with `make cluster` or the `make stream-*` steps.
 
 Docker Desktop needs WSL integration turned on if you use WSL. `make up` starts only MLflow, the API and the UI. Start the heavy Spark services with `make cluster` only when you need them.
 
