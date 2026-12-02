@@ -1,12 +1,8 @@
-# The whole system. From the repo root:
-#   make up        MLflow, the API and the UI (needs data/models, see ml/README.md)
-#   make cluster   Spark and Kafka from Part A's compose/spark-kafka.yml
-# The cluster services are heavy, so `make up` starts only the three services below.
+# MLflow, the API and the UI. From the repo root:
+#   make up        start the three services below (needs data/models, see ml/README.md)
+#   make cluster   Spark and Kafka, from Part A's separate file compose/spark-kafka.yml
+# The cluster file is kept separate on purpose, so `make up` works without it.
 name: lastcall
-
-include:
-  - path: compose/spark-kafka.yml
-    required: false      # Part A's file comes from branch a/spark-cluster; merge it before running make up
 
 services:
   mlflow:

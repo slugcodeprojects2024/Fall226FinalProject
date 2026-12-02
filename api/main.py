@@ -190,7 +190,7 @@ def zones(group: str | None = Query(default=None, description="nightlife, quiete
     z = state["zones"]
     if group:
         z = z[z["zone_group"] == group]
-    return z.to_dict(orient="records")
+    return z.astype(object).where(z.notna(), None).to_dict(orient="records")
 
 
 @app.post("/predict", response_model=PredictOut)
