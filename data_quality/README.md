@@ -37,6 +37,7 @@ The full run read **795,706,245** trip records and kept **757,282,440** (95.2%),
 | 2026-Q2 | 11,759,324 | 94.9% | 63,897,565 | 43,866,582 | 17,062,011 | 95.4% | 16.9 |
 | 2026-Q3 | 10,742,869 | 94.1% | 62,402,410 | 43,307,406 | 16,126,156 | 95.2% | 14.4 |
 
+- Kept by mode: Uber 470,024,881, Lyft 172,408,980, yellow 114,848,579. That is 95.6% of app rows and 93.0% of yellow rows.
 - App trips keep a steady share: 95.2% (2025-Q3) to 96.1% (2024-Q1).
 - Yellow trips vary more: 89.0% (2025-Q3) to 96.1% (2024-Q2). The quarters below 93% are 2025-Q1, 2025-Q2, 2025-Q3, 2025-Q4. The run records don't say which filter dropped them, and those raw files are gone; section 2 shows the reasons for one month that is still on disk.
 
