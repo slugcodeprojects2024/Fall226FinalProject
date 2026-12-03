@@ -11,7 +11,7 @@ Written by `etl/nightlife_zones.py`. The batch job reads the same groups from `d
 
 ## Inputs
 
-- **Trip shares** come from quarters 2024-Q2, all modes.
+- **Trip shares** come from June 2024 trips, all modes. The groups were built after the June 2024 test run, when the 2024-Q2 partition of `gold/pickup_hour_totals` held only June. The full Jan 2024 – Sep 2026 run reused them. Rerunning `etl/nightlife_zones.py` now would read every quarter in that table, so the groups could shift.
 - **Licenses** are the NY State Liquor Authority active-license list, downloaded 2026-11-30. It's a current snapshot, so bars that have closed since are missing.
 - **License counts:** 24,820 NYC licenses, of which 13,598 are on-premises (Additional Bar, Cabaret, Club, Food & Beverage Business, Restaurant).
 - **Map matching:** 13,326 were placed in a taxi zone, 259 had no map point, and 13 fell outside every zone.

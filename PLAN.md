@@ -135,7 +135,7 @@ These are citywide figures over all hours, so they are checks, not findings.
 
 A Spark standalone cluster in Docker Compose: one master and two workers, using the official `apache/spark:3.5.9-python3` image. Kafka runs alongside it (official `apache/kafka:4.3.2` image, no ZooKeeper needed). Both live in `compose/spark-kafka.yml`, which the main `docker-compose.yml` includes, so parts A and C never edit the same file. Anyone can start everything with one command, which also covers reproducibility.
 
-A laptop with about 20 GB free can't hold the full ~18 GB of raw files plus outputs. So the batch job takes six months at a time (about 3.5 GB), lined up with quarters (January–June and July–December), and deletes the raw files after each batch. Each batch still runs across both workers. Every output table is keyed by month or quarter, and no quarter is split across two batches, so the batches produce the same result as one big run. If someone has cloud credits (Dataproc, EMR or Databricks), the same job can run the whole range in one go there.
+A laptop with about 20 GB free can't hold the full ~18 GB of raw files plus outputs. So `etl/run_all.sh` runs the batch job one quarter at a time and deletes the raw files after each batch. Each batch still runs across both workers. Every output table is keyed by month or quarter, and no quarter is split across two batches, so the batches produce the same result as one big run. If someone has cloud credits (Dataproc, EMR or Databricks), the same job can run the whole range in one go there.
 
 Part A shares the output tables with the team through a shared Drive folder. Data never goes into git.
 
@@ -178,7 +178,7 @@ Until the full range is processed, B and C build against June 2024 (`2024-06`). 
 | Day | Part A | Part B | Part C |
 |---|---|---|---|
 | **Sun Nov 29, tonight** | Push the repo skeleton and contracts. Spark cluster in Compose. Download liquor licenses and the taxi zone shapefile. Batch job working on 2024-06 | Python environment (PySpark, XGBoost, MLflow). Training script that reads the sample schema | Compose services for MLflow, API and UI. `/predict` returning placeholder numbers |
-| **Mon Nov 30** | Propose the nightlife-zone list in the morning. Share the 2024-06 outputs by noon. Start the full run in six-month batches. While it runs: Kafka replay and the streaming job. Data quality report | Lookup baseline. First fare models on 2024-06, logged to MLflow and registered | API loads the `champion` models. "Cab or app?" page. Q3 first pass on 2024-06 |
+| **Mon Nov 30** | Propose the nightlife-zone list in the morning. Share the 2024-06 outputs by noon. Start the full run in quarterly batches (`etl/run_all.sh`). While it runs: Kafka replay and the streaming job. Data quality report | Lookup baseline. First fare models on 2024-06, logged to MLflow and registered | API loads the `champion` models. "Cab or app?" page. Q3 first pass on 2024-06 |
 | **Tue Dec 1** | Share the full outputs. Q1 analysis and charts. Write Dataset(s) and Tables | Retrain all models on the full sample and evaluate them against the baseline. Q2 analysis and charts | `/timeline` and the "Leave now or wait?" page. Live panel. One page per question. Q3 on the full data |
 | **Wed Dec 2** | Screenshots and report sections | Screenshots, Problem Statement, model results | System Diagram, final README, screenshots; assemble the report |
 
