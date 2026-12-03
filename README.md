@@ -56,6 +56,8 @@ make insights      # Q1, Q2 and Q3 charts and tables
 make up
 ```
 
+`python ml/export_mlflow.py --data-dir data` packs the MLflow runs and registry into `LastCallMLflow.zip` for sharing. Its paths are rewritten for the Docker MLflow service.
+
 `make pipeline FIRSTQ=2025-Q1 LASTQ=2026-Q3` runs a smaller range, and a failed run resumes from the quarter it stopped at (the script prints the command).
 
 Every Spark run and every training run is logged to MLflow. Open the training runs with `mlflow ui --backend-store-uri sqlite:///data/mlflow.db`.
