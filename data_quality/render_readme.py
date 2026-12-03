@@ -68,6 +68,7 @@ The full run read **{n(read)}** trip records and kept **{n(kept)}** ({p(100 * ke
           p(r.app_kept_pct), f"{r.minutes:.1f}"] for r in q.itertuples()]))
     s.append(f"""
 
+- Kept by mode: Uber {n(q['uber_kept'].sum())}, Lyft {n(q['lyft_kept'].sum())}, yellow {n(q['yellow_kept'].sum())}. That is {p(100 * (q['uber_kept'].sum() + q['lyft_kept'].sum()) / q['app_read'].sum())} of app rows and {p(100 * q['yellow_kept'].sum() / q['yellow_read'].sum())} of yellow rows.
 - App trips keep a steady share: {p(amin.app_kept_pct)} ({amin.quarter}) to {p(amax.app_kept_pct)} ({amax.quarter}).
 - Yellow trips vary more: {p(ymin.yellow_kept_pct)} ({ymin.quarter}) to {p(ymax.yellow_kept_pct)} ({ymax.quarter}). The quarters below 93% are {", ".join(low_yellow)}. The run records don't say which filter dropped them, and those raw files are gone; section 2 shows the reasons for one month that is still on disk.
 

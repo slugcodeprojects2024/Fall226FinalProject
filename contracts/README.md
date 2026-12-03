@@ -67,7 +67,7 @@ All three are null for yellow, null when one of their times is missing, and null
    - Values: `trips`, `wait_p50`, `wait_p90`, `arrival_p50`, `boarding_p50`, `wav_match_rate`
    - Uber and Lyft only. Lyft trips with a WAV request are left out, because their request times are unreliable (see PLAN.md, "Wait-time check"). For maps and the UI.
    - `trips` counts trips with a valid wait (between 0 and 60 minutes). `night_type` and `request_hour` follow the request time.
-   - `arrival_p50` and `boarding_p50` are null where on-scene times are missing (Lyft regular trips in June 2024).
+   - `arrival_p50` and `boarding_p50` are null where on-scene times are missing: Lyft trips without a WAV request until February 2025, and partly in March 2025 (`data_quality/README.md`, section 4).
 5. **`gold/group_hour_waits`**: the same columns as `zone_hour_waits`, with `zone_group` in place of `pu_zone`, computed from all trips in each group. Q1's group comparisons use this table, never combined zone medians.
 6. **`silver/night_trips`**: every trip that starts in a `nightlife` zone between 10 pm and 5 am, on every night of the week, all months. Same columns as `silver/trips_sample`. B uses it for Q2, C for Q3.
 7. **`silver/trips_sample`**:
