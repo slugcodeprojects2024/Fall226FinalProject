@@ -25,13 +25,13 @@ Monday
 - [x] Run Jan 2024 – Sep 2026 in quarterly batches on the cluster (`etl/run_all.sh`), adding `silver/night_trips`
 - [x] Kafka in `compose/spark-kafka.yml` (`apache/kafka:4.3.2`); producer that replays a Friday night from Sep 2026 to `trips.live`
 - [x] Spark Structured Streaming job → `live/zone_stats` in 15-minute windows
-- [ ] Data quality report: rows per month, nulls, negative fares, wait outliers; for each platform, WAV flag and month, how full `on_scene_datetime` is and the share of pickups before the request
+- [x] Data quality report: rows per month, nulls, negative fares, wait outliers; for each platform, WAV flag and month, how full `on_scene_datetime` is and the share of pickups before the request (`data_quality/README.md`)
 
 Tuesday
 - [x] Share the full outputs (Drive folder)
-- [ ] Size and row-count table for the whole range, plus the memory estimate for one machine
+- [x] Size and row-count table for the whole range, plus the memory estimate for one machine (`data_quality/README.md`)
 - [x] Q1 charts from `gold/group_hour_waits`: arrival, boarding and total wait by request hour, 10 pm to 5 am, on Friday and Saturday nights in bar-heavy zones vs weeknights and quieter zones; WAV vs non-WAV (Uber only); WAV requests that got a non-accessible car (dropped: the TLC files hold only completed trips, so every completed WAV request shows an accessible car; the README explains this under Q1)
-- [ ] Write Dataset(s) and Tables
+- [x] Write Dataset(s) and Tables (`report/datasets_and_tables.md`)
 - [ ] Stretch: run Feb 2019 – Dec 2023 overnight
 
 Wednesday
