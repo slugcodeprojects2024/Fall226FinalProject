@@ -26,14 +26,22 @@ What the results show, in short:
 You need Docker Desktop (with WSL integration if you use WSL) and the shared data from the team Drive.
 
 1. Clone the repo and go to its folder.
-2. Unzip the Drive files into the repo's `data/` folder so that `data/gold/`, `data/silver/` and `data/models/` exist. The models come from `LastCallModels.zip`. The summary tables come from Part A's zips.
+2. Unzip the Drive files from the repo root. Part A's zips already contain the `data/` folder, so they unzip in place; `LastCallModels.zip` holds a `models/` folder, so it goes into `data/`. Replace `~/Downloads` with wherever you saved them:
+   ```
+   unzip -o ~/Downloads/lastcall_2024.zip 'data/*'
+   unzip -o ~/Downloads/lastcall_2025.zip 'data/*'
+   unzip -o ~/Downloads/lastcall_2026-H1.zip 'data/*'
+   unzip -o ~/Downloads/lastcall_2026-Q3.zip 'data/*'
+   unzip -o ~/Downloads/LastCallModels.zip -d data
+   ```
+   `'data/*'` extracts only the tables: every Part A zip also carries older copies of `contracts/README.md` and `contracts/zone_groups.md`, which must not replace the repo's. Skip `lastcall_2024-06.zip`, the June 2024 test share, which `lastcall_2024.zip` replaces. You should now have `data/gold/`, `data/silver/` and `data/models/`, and no `data/data/`.
 3. `make up`
 4. Open http://localhost:8501 (the app), http://localhost:8000/docs (the API) and http://localhost:5000 (MLflow).
 5. `make down` stops everything.
 
 The first `make up` builds three images and takes 10 to 15 minutes. After that it takes seconds. `make up` starts only MLflow, the API and the UI. The Spark and Kafka cluster is separate and heavy, and starts only with the steps below.
 
-The live zone panel needs `data/live/zone_stats`. Either unzip `lastcall_live_zone_stats.zip` from the Drive, or run the replay yourself (see "The live panel").
+The live zone panel needs `data/live/zone_stats`. Either unzip `lastcall_live_zone_stats.zip` from the Drive in the repo root, like the others, or run the replay yourself (see "The live panel").
 
 ## Rebuild everything from the raw files
 
