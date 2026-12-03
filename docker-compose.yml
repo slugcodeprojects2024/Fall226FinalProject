@@ -1,0 +1,58 @@
+# MLflow, the API and the UI. From the repo root:
+#   make up        start the three services below (needs data/models, see ml/README.md)
+#   make cluster   Spark and Kafka, from Part A's separate file compose/spark-kafka.yml
+# The cluster file is kept separate on purpose, so `make up` works without it.
+name: lastcall
+
+services:
+  mlflow:
+    build:
+      context: .
+      dockerfile: docker/mlflow.Dockerfile
+    environment:
+      # Let the other containers reach the server by name (mlflow 3.5 and later check the host header).
+      MLFLOW_SERVER_DISABLE_SECURITY_MIDDLEWARE: "true"
+    volumes:
+      - ./data:/data
+    ports:
+      - "5000:5000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    environment:
+      MODEL_SOURCE: folder       # folder loads data/models/<name>; registry loads models:/<name>@champion
+      MODELS_DIR: /data/models
+      DATA_DIR: /data
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+    volumes:
+      - ./data:/data:ro
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+  ui:
+    build:
+      context: .
+      dockerfile: ui/Dockerfile
+    environment:
+      API_URL: http://api:8000
+      INSIGHTS_DIR: /app/insights
+    volumes:
+      - ./insights:/app/insights:ro
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
