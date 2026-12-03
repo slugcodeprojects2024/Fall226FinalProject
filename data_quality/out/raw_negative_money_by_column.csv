@@ -1,0 +1,14 @@
+kind,column,months_with_stats,months_with_negative_min,lowest_value
+fhvhv,base_passenger_fare,26,26,-284.06
+fhvhv,bcf,26,0,-0.0
+fhvhv,driver_pay,26,26,-105.38
+fhvhv,sales_tax,26,0,-0.0
+fhvhv,tips,26,0,-0.0
+fhvhv,tolls,26,0,-0.0
+yellow,extra,26,26,-17.39
+yellow,fare_amount,26,26,-2555.2
+yellow,improvement_surcharge,26,26,-1.0
+yellow,mta_tax,26,26,-21.74
+yellow,tip_amount,26,26,-333.33
+yellow,tolls_amount,26,26,-148.17
+yellow,total_amount,26,26,-2560.2

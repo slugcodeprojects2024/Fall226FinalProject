@@ -1,0 +1,70 @@
+{
+  "batch": "2024-10..2024-12",
+  "months": [
+    "2024-10",
+    "2024-11",
+    "2024-12"
+  ],
+  "partial_quarters": [],
+  "zone_groups_used": true,
+  "sample_fraction": 0.02,
+  "seed": 42,
+  "git_commit": "931c7fa7237b",
+  "rows_read": {
+    "fhvhv 2024-10": 20028282,
+    "yellow 2024-10": 3833771,
+    "fhvhv 2024-11": 19987533,
+    "yellow 2024-11": 3646369,
+    "fhvhv 2024-12": 21068851,
+    "yellow 2024-12": 3668371
+  },
+  "rows_kept_by_mode": {
+    "uber": 44108252,
+    "yellow": 10606540,
+    "lyft": 14283783
+  },
+  "rows_written": {
+    "gold/route_hour_prices": 1250644,
+    "gold/pickup_hour_totals": 26945,
+    "gold/zone_hour_waits": 25288,
+    "silver/trips_sample": 1379595,
+    "gold/group_hour_waits": 324,
+    "silver/night_trips": 4059087
+  },
+  "seconds_per_table": {
+    "gold/route_hour_prices": 272.3,
+    "gold/pickup_hour_totals": 80.2,
+    "gold/zone_hour_waits": 183.1,
+    "silver/trips_sample": 119.2,
+    "gold/group_hour_waits": 160.3,
+    "silver/night_trips": 72.6
+  },
+  "wait_check_citywide": [
+    {
+      "mode": "lyft",
+      "wav_request": false,
+      "trips": 14009220,
+      "wait_p50": 4.75,
+      "arrival_p50": null,
+      "boarding_p50": null
+    },
+    {
+      "mode": "uber",
+      "wav_request": false,
+      "trips": 43626457,
+      "wait_p50": 3.9,
+      "arrival_p50": 2.93,
+      "boarding_p50": 0.7
+    },
+    {
+      "mode": "uber",
+      "wav_request": true,
+      "trips": 113826,
+      "wait_p50": 8.5,
+      "arrival_p50": 5.43,
+      "boarding_p50": 2.6
+    }
+  ],
+  "seconds_total": 1001.1,
+  "finished_at": "2026-12-02T05:03:51Z"
+}
