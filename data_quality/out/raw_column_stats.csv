@@ -1,0 +1,1466 @@
+kind,year_month,column,rows,nulls,min,max
+fhvhv,2024-01,hvfhs_license_num,19663930,,,
+fhvhv,2024-01,dispatching_base_num,19663930,,,
+fhvhv,2024-01,originating_base_num,19663930,,,
+fhvhv,2024-01,request_datetime,19663930,,,
+fhvhv,2024-01,on_scene_datetime,19663930,,,
+fhvhv,2024-01,pickup_datetime,19663930,,,
+fhvhv,2024-01,dropoff_datetime,19663930,,,
+fhvhv,2024-01,PULocationID,19663930,,,
+fhvhv,2024-01,DOLocationID,19663930,,,
+fhvhv,2024-01,trip_miles,19663930,,,
+fhvhv,2024-01,trip_time,19663930,,,
+fhvhv,2024-01,base_passenger_fare,19663930,,,
+fhvhv,2024-01,tolls,19663930,,,
+fhvhv,2024-01,bcf,19663930,,,
+fhvhv,2024-01,sales_tax,19663930,,,
+fhvhv,2024-01,congestion_surcharge,19663930,,,
+fhvhv,2024-01,airport_fee,19663930,,,
+fhvhv,2024-01,tips,19663930,,,
+fhvhv,2024-01,driver_pay,19663930,,,
+fhvhv,2024-01,shared_request_flag,19663930,,,
+fhvhv,2024-01,shared_match_flag,19663930,,,
+fhvhv,2024-01,access_a_ride_flag,19663930,,,
+fhvhv,2024-01,wav_request_flag,19663930,,,
+fhvhv,2024-01,wav_match_flag,19663930,,,
+fhvhv,2024-02,hvfhs_license_num,19359148,,,
+fhvhv,2024-02,dispatching_base_num,19359148,,,
+fhvhv,2024-02,originating_base_num,19359148,,,
+fhvhv,2024-02,request_datetime,19359148,,,
+fhvhv,2024-02,on_scene_datetime,19359148,,,
+fhvhv,2024-02,pickup_datetime,19359148,,,
+fhvhv,2024-02,dropoff_datetime,19359148,,,
+fhvhv,2024-02,PULocationID,19359148,,,
+fhvhv,2024-02,DOLocationID,19359148,,,
+fhvhv,2024-02,trip_miles,19359148,,,
+fhvhv,2024-02,trip_time,19359148,,,
+fhvhv,2024-02,base_passenger_fare,19359148,,,
+fhvhv,2024-02,tolls,19359148,,,
+fhvhv,2024-02,bcf,19359148,,,
+fhvhv,2024-02,sales_tax,19359148,,,
+fhvhv,2024-02,congestion_surcharge,19359148,,,
+fhvhv,2024-02,airport_fee,19359148,,,
+fhvhv,2024-02,tips,19359148,,,
+fhvhv,2024-02,driver_pay,19359148,,,
+fhvhv,2024-02,shared_request_flag,19359148,,,
+fhvhv,2024-02,shared_match_flag,19359148,,,
+fhvhv,2024-02,access_a_ride_flag,19359148,,,
+fhvhv,2024-02,wav_request_flag,19359148,,,
+fhvhv,2024-02,wav_match_flag,19359148,,,
+fhvhv,2024-03,hvfhs_license_num,21280788,,,
+fhvhv,2024-03,dispatching_base_num,21280788,,,
+fhvhv,2024-03,originating_base_num,21280788,,,
+fhvhv,2024-03,request_datetime,21280788,,,
+fhvhv,2024-03,on_scene_datetime,21280788,,,
+fhvhv,2024-03,pickup_datetime,21280788,,,
+fhvhv,2024-03,dropoff_datetime,21280788,,,
+fhvhv,2024-03,PULocationID,21280788,,,
+fhvhv,2024-03,DOLocationID,21280788,,,
+fhvhv,2024-03,trip_miles,21280788,,,
+fhvhv,2024-03,trip_time,21280788,,,
+fhvhv,2024-03,base_passenger_fare,21280788,,,
+fhvhv,2024-03,tolls,21280788,,,
+fhvhv,2024-03,bcf,21280788,,,
+fhvhv,2024-03,sales_tax,21280788,,,
+fhvhv,2024-03,congestion_surcharge,21280788,,,
+fhvhv,2024-03,airport_fee,21280788,,,
+fhvhv,2024-03,tips,21280788,,,
+fhvhv,2024-03,driver_pay,21280788,,,
+fhvhv,2024-03,shared_request_flag,21280788,,,
+fhvhv,2024-03,shared_match_flag,21280788,,,
+fhvhv,2024-03,access_a_ride_flag,21280788,,,
+fhvhv,2024-03,wav_request_flag,21280788,,,
+fhvhv,2024-03,wav_match_flag,21280788,,,
+fhvhv,2024-04,hvfhs_license_num,19733038,,,
+fhvhv,2024-04,dispatching_base_num,19733038,,,
+fhvhv,2024-04,originating_base_num,19733038,,,
+fhvhv,2024-04,request_datetime,19733038,,,
+fhvhv,2024-04,on_scene_datetime,19733038,,,
+fhvhv,2024-04,pickup_datetime,19733038,,,
+fhvhv,2024-04,dropoff_datetime,19733038,,,
+fhvhv,2024-04,PULocationID,19733038,,,
+fhvhv,2024-04,DOLocationID,19733038,,,
+fhvhv,2024-04,trip_miles,19733038,,,
+fhvhv,2024-04,trip_time,19733038,,,
+fhvhv,2024-04,base_passenger_fare,19733038,,,
+fhvhv,2024-04,tolls,19733038,,,
+fhvhv,2024-04,bcf,19733038,,,
+fhvhv,2024-04,sales_tax,19733038,,,
+fhvhv,2024-04,congestion_surcharge,19733038,,,
+fhvhv,2024-04,airport_fee,19733038,,,
+fhvhv,2024-04,tips,19733038,,,
+fhvhv,2024-04,driver_pay,19733038,,,
+fhvhv,2024-04,shared_request_flag,19733038,,,
+fhvhv,2024-04,shared_match_flag,19733038,,,
+fhvhv,2024-04,access_a_ride_flag,19733038,,,
+fhvhv,2024-04,wav_request_flag,19733038,,,
+fhvhv,2024-04,wav_match_flag,19733038,,,
+fhvhv,2024-05,hvfhs_license_num,20704538,,,
+fhvhv,2024-05,dispatching_base_num,20704538,,,
+fhvhv,2024-05,originating_base_num,20704538,,,
+fhvhv,2024-05,request_datetime,20704538,,,
+fhvhv,2024-05,on_scene_datetime,20704538,,,
+fhvhv,2024-05,pickup_datetime,20704538,,,
+fhvhv,2024-05,dropoff_datetime,20704538,,,
+fhvhv,2024-05,PULocationID,20704538,,,
+fhvhv,2024-05,DOLocationID,20704538,,,
+fhvhv,2024-05,trip_miles,20704538,,,
+fhvhv,2024-05,trip_time,20704538,,,
+fhvhv,2024-05,base_passenger_fare,20704538,,,
+fhvhv,2024-05,tolls,20704538,,,
+fhvhv,2024-05,bcf,20704538,,,
+fhvhv,2024-05,sales_tax,20704538,,,
+fhvhv,2024-05,congestion_surcharge,20704538,,,
+fhvhv,2024-05,airport_fee,20704538,,,
+fhvhv,2024-05,tips,20704538,,,
+fhvhv,2024-05,driver_pay,20704538,,,
+fhvhv,2024-05,shared_request_flag,20704538,,,
+fhvhv,2024-05,shared_match_flag,20704538,,,
+fhvhv,2024-05,access_a_ride_flag,20704538,,,
+fhvhv,2024-05,wav_request_flag,20704538,,,
+fhvhv,2024-05,wav_match_flag,20704538,,,
+fhvhv,2024-06,hvfhs_license_num,20123226,,,
+fhvhv,2024-06,dispatching_base_num,20123226,,,
+fhvhv,2024-06,originating_base_num,20123226,,,
+fhvhv,2024-06,request_datetime,20123226,,,
+fhvhv,2024-06,on_scene_datetime,20123226,,,
+fhvhv,2024-06,pickup_datetime,20123226,,,
+fhvhv,2024-06,dropoff_datetime,20123226,,,
+fhvhv,2024-06,PULocationID,20123226,,,
+fhvhv,2024-06,DOLocationID,20123226,,,
+fhvhv,2024-06,trip_miles,20123226,,,
+fhvhv,2024-06,trip_time,20123226,,,
+fhvhv,2024-06,base_passenger_fare,20123226,,,
+fhvhv,2024-06,tolls,20123226,,,
+fhvhv,2024-06,bcf,20123226,,,
+fhvhv,2024-06,sales_tax,20123226,,,
+fhvhv,2024-06,congestion_surcharge,20123226,,,
+fhvhv,2024-06,airport_fee,20123226,,,
+fhvhv,2024-06,tips,20123226,,,
+fhvhv,2024-06,driver_pay,20123226,,,
+fhvhv,2024-06,shared_request_flag,20123226,,,
+fhvhv,2024-06,shared_match_flag,20123226,,,
+fhvhv,2024-06,access_a_ride_flag,20123226,,,
+fhvhv,2024-06,wav_request_flag,20123226,,,
+fhvhv,2024-06,wav_match_flag,20123226,,,
+fhvhv,2024-07,hvfhs_license_num,19182934,,,
+fhvhv,2024-07,dispatching_base_num,19182934,,,
+fhvhv,2024-07,originating_base_num,19182934,,,
+fhvhv,2024-07,request_datetime,19182934,,,
+fhvhv,2024-07,on_scene_datetime,19182934,,,
+fhvhv,2024-07,pickup_datetime,19182934,,,
+fhvhv,2024-07,dropoff_datetime,19182934,,,
+fhvhv,2024-07,PULocationID,19182934,,,
+fhvhv,2024-07,DOLocationID,19182934,,,
+fhvhv,2024-07,trip_miles,19182934,,,
+fhvhv,2024-07,trip_time,19182934,,,
+fhvhv,2024-07,base_passenger_fare,19182934,,,
+fhvhv,2024-07,tolls,19182934,,,
+fhvhv,2024-07,bcf,19182934,,,
+fhvhv,2024-07,sales_tax,19182934,,,
+fhvhv,2024-07,congestion_surcharge,19182934,,,
+fhvhv,2024-07,airport_fee,19182934,,,
+fhvhv,2024-07,tips,19182934,,,
+fhvhv,2024-07,driver_pay,19182934,,,
+fhvhv,2024-07,shared_request_flag,19182934,,,
+fhvhv,2024-07,shared_match_flag,19182934,,,
+fhvhv,2024-07,access_a_ride_flag,19182934,,,
+fhvhv,2024-07,wav_request_flag,19182934,,,
+fhvhv,2024-07,wav_match_flag,19182934,,,
+fhvhv,2024-08,hvfhs_license_num,19128392,0,,
+fhvhv,2024-08,dispatching_base_num,19128392,0,,
+fhvhv,2024-08,originating_base_num,19128392,5003107,,
+fhvhv,2024-08,request_datetime,19128392,0,2024-07-31 22:38:00,2024-09-01 00:15:00
+fhvhv,2024-08,on_scene_datetime,19128392,5003107,2024-07-31 21:45:49,2024-08-31 23:59:59
+fhvhv,2024-08,pickup_datetime,19128392,0,2024-08-01 00:00:00,2024-08-31 23:59:59
+fhvhv,2024-08,dropoff_datetime,19128392,0,2024-08-01 00:01:51,2024-09-01 07:12:45
+fhvhv,2024-08,PULocationID,19128392,0,2,265
+fhvhv,2024-08,DOLocationID,19128392,0,1,265
+fhvhv,2024-08,trip_miles,19128392,0,-0.0,488.662
+fhvhv,2024-08,trip_time,19128392,0,0,39352
+fhvhv,2024-08,base_passenger_fare,19128392,0,-46.84,1581.79
+fhvhv,2024-08,tolls,19128392,0,-0.0,96.8
+fhvhv,2024-08,bcf,19128392,0,-0.0,43.57
+fhvhv,2024-08,sales_tax,19128392,0,-0.0,100.8
+fhvhv,2024-08,congestion_surcharge,19128392,0,-0.0,2.75
+fhvhv,2024-08,airport_fee,19128392,0,-0.0,7.25
+fhvhv,2024-08,tips,19128392,0,-0.0,299.07
+fhvhv,2024-08,driver_pay,19128392,0,-35.7,1126.55
+fhvhv,2024-08,shared_request_flag,19128392,0,,
+fhvhv,2024-08,shared_match_flag,19128392,0,,
+fhvhv,2024-08,access_a_ride_flag,19128392,0,,
+fhvhv,2024-08,wav_request_flag,19128392,0,,
+fhvhv,2024-08,wav_match_flag,19128392,0,,
+fhvhv,2024-09,hvfhs_license_num,19209788,0,,
+fhvhv,2024-09,dispatching_base_num,19209788,0,,
+fhvhv,2024-09,originating_base_num,19209788,4571894,,
+fhvhv,2024-09,request_datetime,19209788,0,2024-08-31 23:10:32,2024-09-30 23:58:59
+fhvhv,2024-09,on_scene_datetime,19209788,4571854,2024-08-31 23:38:49,2024-09-30 23:59:56
+fhvhv,2024-09,pickup_datetime,19209788,0,2024-09-01 00:00:00,2024-09-30 23:59:59
+fhvhv,2024-09,dropoff_datetime,19209788,0,2024-09-01 00:02:21,2024-10-01 01:55:32
+fhvhv,2024-09,PULocationID,19209788,0,1,265
+fhvhv,2024-09,DOLocationID,19209788,0,1,265
+fhvhv,2024-09,trip_miles,19209788,0,-0.0,469.408
+fhvhv,2024-09,trip_time,19209788,0,0,33105
+fhvhv,2024-09,base_passenger_fare,19209788,0,-43.98,1426.55
+fhvhv,2024-09,tolls,19209788,0,-0.0,100.66
+fhvhv,2024-09,bcf,19209788,0,-0.0,39.3
+fhvhv,2024-09,sales_tax,19209788,0,-0.0,95.15
+fhvhv,2024-09,congestion_surcharge,19209788,0,-0.0,5.5
+fhvhv,2024-09,airport_fee,19209788,0,-0.0,7.25
+fhvhv,2024-09,tips,19209788,0,-0.0,227.68
+fhvhv,2024-09,driver_pay,19209788,0,-43.57,1024.93
+fhvhv,2024-09,shared_request_flag,19209788,0,,
+fhvhv,2024-09,shared_match_flag,19209788,0,,
+fhvhv,2024-09,access_a_ride_flag,19209788,0,,
+fhvhv,2024-09,wav_request_flag,19209788,0,,
+fhvhv,2024-09,wav_match_flag,19209788,0,,
+fhvhv,2024-10,hvfhs_license_num,20028282,0,,
+fhvhv,2024-10,dispatching_base_num,20028282,0,,
+fhvhv,2024-10,originating_base_num,20028282,4869406,,
+fhvhv,2024-10,request_datetime,20028282,0,2024-09-30 23:33:05,2024-11-01 00:05:00
+fhvhv,2024-10,on_scene_datetime,20028282,4868965,2024-09-30 23:44:06,2024-10-31 23:59:54
+fhvhv,2024-10,pickup_datetime,20028282,0,2024-10-01 00:00:00,2024-10-31 23:59:59
+fhvhv,2024-10,dropoff_datetime,20028282,0,2024-10-01 00:03:05,2024-11-01 02:25:30
+fhvhv,2024-10,PULocationID,20028282,0,1,265
+fhvhv,2024-10,DOLocationID,20028282,0,1,265
+fhvhv,2024-10,trip_miles,20028282,0,-0.0,455.52
+fhvhv,2024-10,trip_time,20028282,0,0,35091
+fhvhv,2024-10,base_passenger_fare,20028282,0,-30.1,1400.28
+fhvhv,2024-10,tolls,20028282,0,-0.0,96.22
+fhvhv,2024-10,bcf,20028282,0,-0.0,40.96
+fhvhv,2024-10,sales_tax,20028282,0,-0.0,132.88
+fhvhv,2024-10,congestion_surcharge,20028282,0,-0.0,5.5
+fhvhv,2024-10,airport_fee,20028282,0,-0.0,10.0
+fhvhv,2024-10,tips,20028282,0,-0.0,237.1
+fhvhv,2024-10,driver_pay,20028282,0,-46.94,1157.19
+fhvhv,2024-10,shared_request_flag,20028282,0,,
+fhvhv,2024-10,shared_match_flag,20028282,0,,
+fhvhv,2024-10,access_a_ride_flag,20028282,0,,
+fhvhv,2024-10,wav_request_flag,20028282,0,,
+fhvhv,2024-10,wav_match_flag,20028282,0,,
+fhvhv,2024-11,hvfhs_license_num,19987533,0,,
+fhvhv,2024-11,dispatching_base_num,19987533,0,,
+fhvhv,2024-11,originating_base_num,19987533,4846471,,
+fhvhv,2024-11,request_datetime,19987533,0,2024-10-31 23:00:00,2024-12-01 00:05:00
+fhvhv,2024-11,on_scene_datetime,19987533,4846462,2024-10-31 23:09:11,2024-11-30 23:59:55
+fhvhv,2024-11,pickup_datetime,19987533,0,2024-11-01 00:00:00,2024-11-30 23:59:59
+fhvhv,2024-11,dropoff_datetime,19987533,0,2024-11-01 00:02:24,2024-12-01 02:48:18
+fhvhv,2024-11,PULocationID,19987533,0,1,265
+fhvhv,2024-11,DOLocationID,19987533,0,1,265
+fhvhv,2024-11,trip_miles,19987533,0,-0.0,339.27
+fhvhv,2024-11,trip_time,19987533,0,0,35714
+fhvhv,2024-11,base_passenger_fare,19987533,0,-41.15,1814.98
+fhvhv,2024-11,tolls,19987533,0,-0.0,93.37
+fhvhv,2024-11,bcf,19987533,0,-0.0,49.92
+fhvhv,2024-11,sales_tax,19987533,0,-0.0,90.81
+fhvhv,2024-11,congestion_surcharge,19987533,0,-0.0,5.5
+fhvhv,2024-11,airport_fee,19987533,0,-0.0,7.25
+fhvhv,2024-11,tips,19987533,0,-0.0,212.98
+fhvhv,2024-11,driver_pay,19987533,0,-42.03,1015.91
+fhvhv,2024-11,shared_request_flag,19987533,0,,
+fhvhv,2024-11,shared_match_flag,19987533,0,,
+fhvhv,2024-11,access_a_ride_flag,19987533,0,,
+fhvhv,2024-11,wav_request_flag,19987533,0,,
+fhvhv,2024-11,wav_match_flag,19987533,0,,
+fhvhv,2024-12,hvfhs_license_num,21068851,0,,
+fhvhv,2024-12,dispatching_base_num,21068851,0,,
+fhvhv,2024-12,originating_base_num,21068851,5121647,,
+fhvhv,2024-12,request_datetime,21068851,0,2024-11-30 23:19:00,2025-01-01 00:10:00
+fhvhv,2024-12,on_scene_datetime,21068851,5121638,2024-11-30 22:22:04,2024-12-31 23:59:59
+fhvhv,2024-12,pickup_datetime,21068851,0,2024-12-01 00:00:00,2024-12-31 23:59:59
+fhvhv,2024-12,dropoff_datetime,21068851,0,2024-12-01 00:01:33,2025-01-01 02:04:13
+fhvhv,2024-12,PULocationID,21068851,0,1,265
+fhvhv,2024-12,DOLocationID,21068851,0,1,265
+fhvhv,2024-12,trip_miles,21068851,0,-0.0,555.25
+fhvhv,2024-12,trip_time,21068851,0,0,30150
+fhvhv,2024-12,base_passenger_fare,21068851,0,-25.59,2473.36
+fhvhv,2024-12,tolls,21068851,0,-0.0,109.61
+fhvhv,2024-12,bcf,21068851,0,-0.0,68.02
+fhvhv,2024-12,sales_tax,21068851,0,-0.0,101.47
+fhvhv,2024-12,congestion_surcharge,21068851,0,-0.0,5.5
+fhvhv,2024-12,airport_fee,21068851,0,-0.0,7.25
+fhvhv,2024-12,tips,21068851,0,-0.0,336.21
+fhvhv,2024-12,driver_pay,21068851,0,-105.38,1237.6
+fhvhv,2024-12,shared_request_flag,21068851,0,,
+fhvhv,2024-12,shared_match_flag,21068851,0,,
+fhvhv,2024-12,access_a_ride_flag,21068851,0,,
+fhvhv,2024-12,wav_request_flag,21068851,0,,
+fhvhv,2024-12,wav_match_flag,21068851,0,,
+fhvhv,2025-01,hvfhs_license_num,20405666,0,,
+fhvhv,2025-01,dispatching_base_num,20405666,0,,
+fhvhv,2025-01,originating_base_num,20405666,5035135,,
+fhvhv,2025-01,request_datetime,20405666,0,2024-12-31 22:31:09,2025-02-01 00:10:00
+fhvhv,2025-01,on_scene_datetime,20405666,5035135,2024-12-31 23:25:35,2025-01-31 23:59:59
+fhvhv,2025-01,pickup_datetime,20405666,0,2025-01-01 00:00:00,2025-01-31 23:59:59
+fhvhv,2025-01,dropoff_datetime,20405666,0,2025-01-01 00:01:48,2025-02-01 01:50:34
+fhvhv,2025-01,PULocationID,20405666,0,1,265
+fhvhv,2025-01,DOLocationID,20405666,0,1,265
+fhvhv,2025-01,trip_miles,20405666,0,-0.0,507.22
+fhvhv,2025-01,trip_time,20405666,0,0,29402
+fhvhv,2025-01,base_passenger_fare,20405666,0,-27.98,1420.4
+fhvhv,2025-01,tolls,20405666,0,-0.0,107.62
+fhvhv,2025-01,bcf,20405666,0,-0.0,39.02
+fhvhv,2025-01,sales_tax,20405666,0,-0.0,114.32
+fhvhv,2025-01,congestion_surcharge,20405666,0,-0.0,5.5
+fhvhv,2025-01,airport_fee,20405666,0,-0.0,7.25
+fhvhv,2025-01,tips,20405666,0,-0.0,201.98
+fhvhv,2025-01,driver_pay,20405666,0,-55.02,994.2
+fhvhv,2025-01,shared_request_flag,20405666,0,,
+fhvhv,2025-01,shared_match_flag,20405666,0,,
+fhvhv,2025-01,access_a_ride_flag,20405666,0,,
+fhvhv,2025-01,wav_request_flag,20405666,0,,
+fhvhv,2025-01,wav_match_flag,20405666,0,,
+fhvhv,2025-01,cbd_congestion_fee,20405666,0,-0.0,3.0
+fhvhv,2025-02,hvfhs_license_num,19339461,0,,
+fhvhv,2025-02,dispatching_base_num,19339461,0,,
+fhvhv,2025-02,originating_base_num,19339461,4906388,,
+fhvhv,2025-02,request_datetime,19339461,0,2025-01-31 22:53:00,2025-03-01 00:06:03
+fhvhv,2025-02,on_scene_datetime,19339461,4906388,2025-01-31 22:39:03,2025-02-28 23:59:59
+fhvhv,2025-02,pickup_datetime,19339461,0,2025-02-01 00:00:00,2025-02-28 23:59:59
+fhvhv,2025-02,dropoff_datetime,19339461,0,2025-02-01 00:02:45,2025-03-01 02:46:18
+fhvhv,2025-02,PULocationID,19339461,0,1,265
+fhvhv,2025-02,DOLocationID,19339461,0,1,265
+fhvhv,2025-02,trip_miles,19339461,0,-0.0,518.98
+fhvhv,2025-02,trip_time,19339461,0,0,29402
+fhvhv,2025-02,base_passenger_fare,19339461,0,-19.0,1612.62
+fhvhv,2025-02,tolls,19339461,0,-0.0,96.23
+fhvhv,2025-02,bcf,19339461,0,-0.0,40.32
+fhvhv,2025-02,sales_tax,19339461,0,-0.0,151.54
+fhvhv,2025-02,congestion_surcharge,19339461,0,-0.0,5.5
+fhvhv,2025-02,airport_fee,19339461,0,-0.0,7.25
+fhvhv,2025-02,tips,19339461,0,-0.0,279.49
+fhvhv,2025-02,driver_pay,19339461,0,-94.96,898.04
+fhvhv,2025-02,shared_request_flag,19339461,0,,
+fhvhv,2025-02,shared_match_flag,19339461,0,,
+fhvhv,2025-02,access_a_ride_flag,19339461,0,,
+fhvhv,2025-02,wav_request_flag,19339461,0,,
+fhvhv,2025-02,wav_match_flag,19339461,0,,
+fhvhv,2025-02,cbd_congestion_fee,19339461,0,-0.0,3.0
+fhvhv,2025-03,hvfhs_license_num,20536879,0,,
+fhvhv,2025-03,dispatching_base_num,20536879,0,,
+fhvhv,2025-03,originating_base_num,20536879,5973083,,
+fhvhv,2025-03,request_datetime,20536879,0,2025-02-28 22:07:00,2025-03-31 23:58:39
+fhvhv,2025-03,on_scene_datetime,20536879,928830,2025-02-28 23:02:20,2025-03-31 23:59:53
+fhvhv,2025-03,pickup_datetime,20536879,0,2025-03-01 00:00:00,2025-03-31 23:59:58
+fhvhv,2025-03,dropoff_datetime,20536879,0,2025-03-01 00:02:19,2025-04-01 01:40:23
+fhvhv,2025-03,PULocationID,20536879,0,1,265
+fhvhv,2025-03,DOLocationID,20536879,0,1,265
+fhvhv,2025-03,trip_miles,20536879,0,-0.0,403.24
+fhvhv,2025-03,trip_time,20536879,0,0,31532
+fhvhv,2025-03,base_passenger_fare,20536879,0,-32.9,1350.24
+fhvhv,2025-03,tolls,20536879,0,-0.0,169.13
+fhvhv,2025-03,bcf,20536879,0,-0.0,33.72
+fhvhv,2025-03,sales_tax,20536879,0,-0.0,110.55
+fhvhv,2025-03,congestion_surcharge,20536879,0,-0.0,5.5
+fhvhv,2025-03,airport_fee,20536879,0,-0.0,7.25
+fhvhv,2025-03,tips,20536879,0,-0.0,208.97
+fhvhv,2025-03,driver_pay,20536879,0,-25.67,1099.6
+fhvhv,2025-03,shared_request_flag,20536879,0,,
+fhvhv,2025-03,shared_match_flag,20536879,0,,
+fhvhv,2025-03,access_a_ride_flag,20536879,0,,
+fhvhv,2025-03,wav_request_flag,20536879,0,,
+fhvhv,2025-03,wav_match_flag,20536879,0,,
+fhvhv,2025-03,cbd_congestion_fee,20536879,0,-0.0,3.0
+fhvhv,2025-04,hvfhs_license_num,19753983,0,,
+fhvhv,2025-04,dispatching_base_num,19753983,0,,
+fhvhv,2025-04,originating_base_num,19753983,5377665,,
+fhvhv,2025-04,request_datetime,19753983,0,2025-03-31 23:15:38,2025-05-01 00:10:01
+fhvhv,2025-04,on_scene_datetime,19753983,0,2025-03-31 23:21:09,2025-04-30 23:59:50
+fhvhv,2025-04,pickup_datetime,19753983,0,2025-04-01 00:00:00,2025-04-30 23:59:59
+fhvhv,2025-04,dropoff_datetime,19753983,0,2025-04-01 00:02:40,2025-05-01 02:21:09
+fhvhv,2025-04,PULocationID,19753983,0,2,265
+fhvhv,2025-04,DOLocationID,19753983,0,1,265
+fhvhv,2025-04,trip_miles,19753983,0,-0.0,382.38
+fhvhv,2025-04,trip_time,19753983,0,0,32052
+fhvhv,2025-04,base_passenger_fare,19753983,0,-35.74,1282.28
+fhvhv,2025-04,tolls,19753983,0,-0.0,88.63
+fhvhv,2025-04,bcf,19753983,0,-0.0,32.02
+fhvhv,2025-04,sales_tax,19753983,0,-0.0,109.71
+fhvhv,2025-04,congestion_surcharge,19753983,0,-0.0,5.5
+fhvhv,2025-04,airport_fee,19753983,0,-0.0,7.25
+fhvhv,2025-04,tips,19753983,0,-0.0,191.06
+fhvhv,2025-04,driver_pay,19753983,0,-46.14,838.44
+fhvhv,2025-04,shared_request_flag,19753983,0,,
+fhvhv,2025-04,shared_match_flag,19753983,0,,
+fhvhv,2025-04,access_a_ride_flag,19753983,0,,
+fhvhv,2025-04,wav_request_flag,19753983,0,,
+fhvhv,2025-04,wav_match_flag,19753983,0,,
+fhvhv,2025-04,cbd_congestion_fee,19753983,0,-0.0,3.0
+fhvhv,2025-05,hvfhs_license_num,21091193,0,,
+fhvhv,2025-05,dispatching_base_num,21091193,0,,
+fhvhv,2025-05,originating_base_num,21091193,6034550,,
+fhvhv,2025-05,request_datetime,21091193,0,2025-04-30 23:36:17,2025-06-01 00:16:47
+fhvhv,2025-05,on_scene_datetime,21091193,0,2025-04-30 23:34:18,2025-06-01 00:02:41
+fhvhv,2025-05,pickup_datetime,21091193,0,2025-05-01 00:00:00,2025-05-31 23:59:59
+fhvhv,2025-05,dropoff_datetime,21091193,0,2025-05-01 00:03:01,2025-06-01 03:19:25
+fhvhv,2025-05,PULocationID,21091193,0,1,265
+fhvhv,2025-05,DOLocationID,21091193,0,1,265
+fhvhv,2025-05,trip_miles,21091193,0,-0.0,276.18
+fhvhv,2025-05,trip_time,21091193,0,0,35036
+fhvhv,2025-05,base_passenger_fare,21091193,0,-50.96,1691.79
+fhvhv,2025-05,tolls,21091193,0,-0.0,93.49
+fhvhv,2025-05,bcf,21091193,0,-0.0,42.28
+fhvhv,2025-05,sales_tax,21091193,0,-0.0,158.45
+fhvhv,2025-05,congestion_surcharge,21091193,0,-0.0,5.5
+fhvhv,2025-05,airport_fee,21091193,0,-0.0,7.5
+fhvhv,2025-05,tips,21091193,0,-0.0,199.4
+fhvhv,2025-05,driver_pay,21091193,0,-27.12,954.21
+fhvhv,2025-05,shared_request_flag,21091193,0,,
+fhvhv,2025-05,shared_match_flag,21091193,0,,
+fhvhv,2025-05,access_a_ride_flag,21091193,0,,
+fhvhv,2025-05,wav_request_flag,21091193,0,,
+fhvhv,2025-05,wav_match_flag,21091193,0,,
+fhvhv,2025-05,cbd_congestion_fee,21091193,0,-0.0,3.0
+fhvhv,2025-06,hvfhs_license_num,19868009,0,,
+fhvhv,2025-06,dispatching_base_num,19868009,0,,
+fhvhv,2025-06,originating_base_num,19868009,5682468,,
+fhvhv,2025-06,request_datetime,19868009,0,2025-05-31 23:25:40,2025-07-01 00:04:10
+fhvhv,2025-06,on_scene_datetime,19868009,0,2025-05-31 23:33:08,2025-06-30 23:59:55
+fhvhv,2025-06,pickup_datetime,19868009,0,2025-06-01 00:00:00,2025-06-30 23:59:59
+fhvhv,2025-06,dropoff_datetime,19868009,0,2025-06-01 00:02:07,2025-07-01 02:39:52
+fhvhv,2025-06,PULocationID,19868009,0,2,265
+fhvhv,2025-06,DOLocationID,19868009,0,1,265
+fhvhv,2025-06,trip_miles,19868009,0,-0.0,321.55
+fhvhv,2025-06,trip_time,19868009,0,0,34989
+fhvhv,2025-06,base_passenger_fare,19868009,0,-58.43,1450.51
+fhvhv,2025-06,tolls,19868009,0,-0.0,79.82
+fhvhv,2025-06,bcf,19868009,0,-0.0,36.26
+fhvhv,2025-06,sales_tax,19868009,0,-0.0,130.15
+fhvhv,2025-06,congestion_surcharge,19868009,0,-0.0,5.5
+fhvhv,2025-06,airport_fee,19868009,0,-0.0,10.0
+fhvhv,2025-06,tips,19868009,0,-0.0,237.6
+fhvhv,2025-06,driver_pay,19868009,0,-20.07,1033.02
+fhvhv,2025-06,shared_request_flag,19868009,0,,
+fhvhv,2025-06,shared_match_flag,19868009,0,,
+fhvhv,2025-06,access_a_ride_flag,19868009,0,,
+fhvhv,2025-06,wav_request_flag,19868009,0,,
+fhvhv,2025-06,wav_match_flag,19868009,0,,
+fhvhv,2025-06,cbd_congestion_fee,19868009,0,-0.0,3.0
+fhvhv,2025-07,hvfhs_license_num,19653012,0,,
+fhvhv,2025-07,dispatching_base_num,19653012,0,,
+fhvhv,2025-07,originating_base_num,19653012,5492276,,
+fhvhv,2025-07,request_datetime,19653012,0,2025-06-30 23:17:00,2025-08-01 00:03:23
+fhvhv,2025-07,on_scene_datetime,19653012,0,2025-06-30 22:30:16,2025-07-31 23:59:56
+fhvhv,2025-07,pickup_datetime,19653012,0,2025-07-01 00:00:00,2025-07-31 23:59:59
+fhvhv,2025-07,dropoff_datetime,19653012,0,2025-07-01 00:02:29,2025-08-01 04:14:23
+fhvhv,2025-07,PULocationID,19653012,0,2,265
+fhvhv,2025-07,DOLocationID,19653012,0,1,265
+fhvhv,2025-07,trip_miles,19653012,0,-0.0,450.59
+fhvhv,2025-07,trip_time,19653012,0,1,35554
+fhvhv,2025-07,base_passenger_fare,19653012,0,-35.91,2215.64
+fhvhv,2025-07,tolls,19653012,0,-0.0,80.2
+fhvhv,2025-07,bcf,19653012,0,-0.0,55.39
+fhvhv,2025-07,sales_tax,19653012,0,-0.0,126.11
+fhvhv,2025-07,congestion_surcharge,19653012,0,-0.0,5.5
+fhvhv,2025-07,airport_fee,19653012,0,-0.0,7.5
+fhvhv,2025-07,tips,19653012,0,-0.0,250.39
+fhvhv,2025-07,driver_pay,19653012,0,-35.38,1579.08
+fhvhv,2025-07,shared_request_flag,19653012,0,,
+fhvhv,2025-07,shared_match_flag,19653012,0,,
+fhvhv,2025-07,access_a_ride_flag,19653012,0,,
+fhvhv,2025-07,wav_request_flag,19653012,0,,
+fhvhv,2025-07,wav_match_flag,19653012,0,,
+fhvhv,2025-07,cbd_congestion_fee,19653012,0,-0.0,3.0
+fhvhv,2025-08,hvfhs_license_num,19271461,0,,
+fhvhv,2025-08,dispatching_base_num,19271461,0,,
+fhvhv,2025-08,originating_base_num,19271461,5692756,,
+fhvhv,2025-08,request_datetime,19271461,0,2025-07-31 23:20:00,2025-09-01 00:10:00
+fhvhv,2025-08,on_scene_datetime,19271461,0,2025-07-31 22:32:22,2025-08-31 23:59:59
+fhvhv,2025-08,pickup_datetime,19271461,0,2025-08-01 00:00:00,2025-08-31 23:59:59
+fhvhv,2025-08,dropoff_datetime,19271461,0,2025-08-01 00:02:09,2025-09-01 03:40:37
+fhvhv,2025-08,PULocationID,19271461,0,1,265
+fhvhv,2025-08,DOLocationID,19271461,0,1,265
+fhvhv,2025-08,trip_miles,19271461,0,-0.0,441.99
+fhvhv,2025-08,trip_time,19271461,0,0,35931
+fhvhv,2025-08,base_passenger_fare,19271461,0,-36.26,1488.94
+fhvhv,2025-08,tolls,19271461,0,-0.0,98.46
+fhvhv,2025-08,bcf,19271461,0,-0.0,37.19
+fhvhv,2025-08,sales_tax,19271461,0,-0.0,118.55
+fhvhv,2025-08,congestion_surcharge,19271461,0,-0.0,8.25
+fhvhv,2025-08,airport_fee,19271461,0,-0.0,6.85
+fhvhv,2025-08,tips,19271461,0,-0.0,210.86
+fhvhv,2025-08,driver_pay,19271461,0,-20.77,1123.83
+fhvhv,2025-08,shared_request_flag,19271461,0,,
+fhvhv,2025-08,shared_match_flag,19271461,0,,
+fhvhv,2025-08,access_a_ride_flag,19271461,0,,
+fhvhv,2025-08,wav_request_flag,19271461,0,,
+fhvhv,2025-08,wav_match_flag,19271461,0,,
+fhvhv,2025-08,cbd_congestion_fee,19271461,0,-0.0,4.5
+fhvhv,2025-09,hvfhs_license_num,19434641,0,,
+fhvhv,2025-09,dispatching_base_num,19434641,0,,
+fhvhv,2025-09,originating_base_num,19434641,5368286,,
+fhvhv,2025-09,request_datetime,19434641,0,2025-08-31 23:10:00,2025-10-01 00:11:22
+fhvhv,2025-09,on_scene_datetime,19434641,0,2025-08-31 23:06:32,2025-09-30 23:59:58
+fhvhv,2025-09,pickup_datetime,19434641,0,2025-09-01 00:00:00,2025-09-30 23:59:59
+fhvhv,2025-09,dropoff_datetime,19434641,0,2025-09-01 00:02:03,2025-10-01 03:47:48
+fhvhv,2025-09,PULocationID,19434641,0,1,265
+fhvhv,2025-09,DOLocationID,19434641,0,1,265
+fhvhv,2025-09,trip_miles,19434641,0,-0.0,318.98
+fhvhv,2025-09,trip_time,19434641,0,0,35705
+fhvhv,2025-09,base_passenger_fare,19434641,0,-46.41,1403.2
+fhvhv,2025-09,tolls,19434641,0,-0.0,76.07
+fhvhv,2025-09,bcf,19434641,0,-0.0,35.95
+fhvhv,2025-09,sales_tax,19434641,0,-0.0,128.98
+fhvhv,2025-09,congestion_surcharge,19434641,0,-0.0,8.25
+fhvhv,2025-09,airport_fee,19434641,0,-0.0,7.5
+fhvhv,2025-09,tips,19434641,0,-0.0,231.88
+fhvhv,2025-09,driver_pay,19434641,0,-37.99,2022.09
+fhvhv,2025-09,shared_request_flag,19434641,0,,
+fhvhv,2025-09,shared_match_flag,19434641,0,,
+fhvhv,2025-09,access_a_ride_flag,19434641,0,,
+fhvhv,2025-09,wav_request_flag,19434641,0,,
+fhvhv,2025-09,wav_match_flag,19434641,0,,
+fhvhv,2025-09,cbd_congestion_fee,19434641,0,-0.0,4.5
+fhvhv,2025-10,hvfhs_license_num,21308701,0,,
+fhvhv,2025-10,dispatching_base_num,21308701,0,,
+fhvhv,2025-10,originating_base_num,21308701,5818199,,
+fhvhv,2025-10,request_datetime,21308701,0,2025-09-30 23:31:16,2025-11-01 00:10:00
+fhvhv,2025-10,on_scene_datetime,21308701,0,2025-09-30 23:45:27,2025-11-01 00:05:50
+fhvhv,2025-10,pickup_datetime,21308701,0,2025-10-01 00:00:00,2025-10-31 23:59:59
+fhvhv,2025-10,dropoff_datetime,21308701,0,2025-10-01 00:02:04,2025-11-01 06:38:52
+fhvhv,2025-10,PULocationID,21308701,0,1,265
+fhvhv,2025-10,DOLocationID,21308701,0,1,265
+fhvhv,2025-10,trip_miles,21308701,0,-0.0,5380.78
+fhvhv,2025-10,trip_time,21308701,0,0,48261
+fhvhv,2025-10,base_passenger_fare,21308701,0,-233.55,1647.97
+fhvhv,2025-10,tolls,21308701,0,-0.0,106.83
+fhvhv,2025-10,bcf,21308701,0,-0.0,41.2
+fhvhv,2025-10,sales_tax,21308701,0,-0.0,148.3
+fhvhv,2025-10,congestion_surcharge,21308701,0,-0.0,5.5
+fhvhv,2025-10,airport_fee,21308701,0,-0.0,6.85
+fhvhv,2025-10,tips,21308701,0,-0.0,206.4
+fhvhv,2025-10,driver_pay,21308701,0,-23.26,1187.37
+fhvhv,2025-10,shared_request_flag,21308701,0,,
+fhvhv,2025-10,shared_match_flag,21308701,0,,
+fhvhv,2025-10,access_a_ride_flag,21308701,0,,
+fhvhv,2025-10,wav_request_flag,21308701,0,,
+fhvhv,2025-10,wav_match_flag,21308701,0,,
+fhvhv,2025-10,cbd_congestion_fee,21308701,0,-0.0,3.0
+fhvhv,2025-11,hvfhs_license_num,20818240,0,,
+fhvhv,2025-11,dispatching_base_num,20818240,0,,
+fhvhv,2025-11,originating_base_num,20818240,5889854,,
+fhvhv,2025-11,request_datetime,20818240,0,2025-10-31 23:02:29,2025-12-01 00:34:00
+fhvhv,2025-11,on_scene_datetime,20818240,0,2025-10-31 23:17:39,2025-11-30 23:59:51
+fhvhv,2025-11,pickup_datetime,20818240,0,2025-11-01 00:00:00,2025-11-30 23:59:59
+fhvhv,2025-11,dropoff_datetime,20818240,0,2025-11-01 00:02:25,2025-12-01 02:41:30
+fhvhv,2025-11,PULocationID,20818240,0,1,265
+fhvhv,2025-11,DOLocationID,20818240,0,1,265
+fhvhv,2025-11,trip_miles,20818240,0,-0.0,537.45
+fhvhv,2025-11,trip_time,20818240,0,0,50454
+fhvhv,2025-11,base_passenger_fare,20818240,0,-212.33,2745.06
+fhvhv,2025-11,tolls,20818240,0,-0.0,122.42
+fhvhv,2025-11,bcf,20818240,0,-0.0,68.63
+fhvhv,2025-11,sales_tax,20818240,0,-0.0,246.9
+fhvhv,2025-11,congestion_surcharge,20818240,0,-0.0,5.5
+fhvhv,2025-11,airport_fee,20818240,0,-0.0,6.85
+fhvhv,2025-11,tips,20818240,0,-0.0,202.99
+fhvhv,2025-11,driver_pay,20818240,0,-16.08,1922.79
+fhvhv,2025-11,shared_request_flag,20818240,0,,
+fhvhv,2025-11,shared_match_flag,20818240,0,,
+fhvhv,2025-11,access_a_ride_flag,20818240,0,,
+fhvhv,2025-11,wav_request_flag,20818240,0,,
+fhvhv,2025-11,wav_match_flag,20818240,0,,
+fhvhv,2025-11,cbd_congestion_fee,20818240,0,-0.0,3.0
+fhvhv,2025-12,hvfhs_license_num,22108438,0,,
+fhvhv,2025-12,dispatching_base_num,22108438,0,,
+fhvhv,2025-12,originating_base_num,22108438,6114386,,
+fhvhv,2025-12,request_datetime,22108438,0,2025-11-30 16:19:00,2026-01-01 00:25:53
+fhvhv,2025-12,on_scene_datetime,22108438,0,2025-11-30 23:23:37,2025-12-31 23:59:58
+fhvhv,2025-12,pickup_datetime,22108438,0,2025-12-01 00:00:00,2025-12-31 23:59:59
+fhvhv,2025-12,dropoff_datetime,22108438,0,2025-12-01 00:02:28,2026-01-01 03:07:41
+fhvhv,2025-12,PULocationID,22108438,0,1,265
+fhvhv,2025-12,DOLocationID,22108438,0,1,265
+fhvhv,2025-12,trip_miles,22108438,0,-0.0,529.66
+fhvhv,2025-12,trip_time,22108438,0,0,47657
+fhvhv,2025-12,base_passenger_fare,22108438,0,-247.3,1775.35
+fhvhv,2025-12,tolls,22108438,0,-0.0,80.32
+fhvhv,2025-12,bcf,22108438,0,-0.0,47.21
+fhvhv,2025-12,sales_tax,22108438,0,-0.0,170.89
+fhvhv,2025-12,congestion_surcharge,22108438,0,-0.0,5.5
+fhvhv,2025-12,airport_fee,22108438,0,-0.0,6.85
+fhvhv,2025-12,tips,22108438,0,-0.0,205.33
+fhvhv,2025-12,driver_pay,22108438,0,-16.06,1672.04
+fhvhv,2025-12,shared_request_flag,22108438,0,,
+fhvhv,2025-12,shared_match_flag,22108438,0,,
+fhvhv,2025-12,access_a_ride_flag,22108438,0,,
+fhvhv,2025-12,wav_request_flag,22108438,0,,
+fhvhv,2025-12,wav_match_flag,22108438,0,,
+fhvhv,2025-12,cbd_congestion_fee,22108438,0,-0.0,3.0
+fhvhv,2026-01,hvfhs_license_num,20940373,0,,
+fhvhv,2026-01,dispatching_base_num,20940373,0,,
+fhvhv,2026-01,originating_base_num,20940373,5676843,,
+fhvhv,2026-01,request_datetime,20940373,0,2025-12-31 23:00:00,2026-02-01 00:43:00
+fhvhv,2026-01,on_scene_datetime,20940373,0,2025-12-31 23:07:56,2026-01-31 23:59:56
+fhvhv,2026-01,pickup_datetime,20940373,0,2026-01-01 00:00:00,2026-01-31 23:59:59
+fhvhv,2026-01,dropoff_datetime,20940373,0,2026-01-01 00:00:56,2026-02-01 04:46:31
+fhvhv,2026-01,PULocationID,20940373,0,1,265
+fhvhv,2026-01,DOLocationID,20940373,0,1,265
+fhvhv,2026-01,trip_miles,20940373,0,-0.0,1454.43
+fhvhv,2026-01,trip_time,20940373,0,0,44998
+fhvhv,2026-01,base_passenger_fare,20940373,0,-260.9,1596.1
+fhvhv,2026-01,tolls,20940373,0,-0.0,108.41
+fhvhv,2026-01,bcf,20940373,0,-0.0,40.22
+fhvhv,2026-01,sales_tax,20940373,0,-0.0,121.09
+fhvhv,2026-01,congestion_surcharge,20940373,0,-0.0,5.5
+fhvhv,2026-01,airport_fee,20940373,0,-0.0,6.85
+fhvhv,2026-01,tips,20940373,0,-0.0,223.25
+fhvhv,2026-01,driver_pay,20940373,0,-29.68,1243.91
+fhvhv,2026-01,shared_request_flag,20940373,0,,
+fhvhv,2026-01,shared_match_flag,20940373,0,,
+fhvhv,2026-01,access_a_ride_flag,20940373,0,,
+fhvhv,2026-01,wav_request_flag,20940373,0,,
+fhvhv,2026-01,wav_match_flag,20940373,0,,
+fhvhv,2026-01,cbd_congestion_fee,20940373,0,-0.0,3.0
+fhvhv,2026-02,hvfhs_license_num,19875686,0,,
+fhvhv,2026-02,dispatching_base_num,19875686,0,,
+fhvhv,2026-02,originating_base_num,19875686,5691209,,
+fhvhv,2026-02,request_datetime,19875686,0,2026-01-31 20:25:00,2026-03-01 00:22:00
+fhvhv,2026-02,on_scene_datetime,19875686,0,2026-01-31 22:29:43,2026-03-01 00:12:37
+fhvhv,2026-02,pickup_datetime,19875686,0,2026-02-01 00:00:00,2026-02-28 23:59:59
+fhvhv,2026-02,dropoff_datetime,19875686,0,2026-02-01 00:02:28,2026-03-01 02:40:42
+fhvhv,2026-02,PULocationID,19875686,0,1,265
+fhvhv,2026-02,DOLocationID,19875686,0,1,265
+fhvhv,2026-02,trip_miles,19875686,0,-0.0,1625.94
+fhvhv,2026-02,trip_time,19875686,0,0,40598
+fhvhv,2026-02,base_passenger_fare,19875686,0,-60.36,1389.56
+fhvhv,2026-02,tolls,19875686,0,-0.0,89.39
+fhvhv,2026-02,bcf,19875686,0,-0.0,35.06
+fhvhv,2026-02,sales_tax,19875686,0,-0.0,123.57
+fhvhv,2026-02,congestion_surcharge,19875686,0,-0.0,5.5
+fhvhv,2026-02,airport_fee,19875686,0,-0.0,6.85
+fhvhv,2026-02,tips,19875686,0,-0.0,285.53
+fhvhv,2026-02,driver_pay,19875686,0,-10.85,1215.01
+fhvhv,2026-02,shared_request_flag,19875686,0,,
+fhvhv,2026-02,shared_match_flag,19875686,0,,
+fhvhv,2026-02,access_a_ride_flag,19875686,0,,
+fhvhv,2026-02,wav_request_flag,19875686,0,,
+fhvhv,2026-02,wav_match_flag,19875686,0,,
+fhvhv,2026-02,cbd_congestion_fee,19875686,0,-0.0,3.0
+fhvhv,2026-03,hvfhs_license_num,22058358,0,,
+fhvhv,2026-03,dispatching_base_num,22058358,0,,
+fhvhv,2026-03,originating_base_num,22058358,6079600,,
+fhvhv,2026-03,request_datetime,22058358,0,2026-02-28 22:17:10,2026-04-01 00:19:00
+fhvhv,2026-03,on_scene_datetime,22058358,0,2026-02-28 23:05:16,2026-03-31 23:59:54
+fhvhv,2026-03,pickup_datetime,22058358,0,2026-03-01 00:00:00,2026-03-31 23:59:59
+fhvhv,2026-03,dropoff_datetime,22058358,0,2026-03-01 00:02:36,2026-04-01 05:29:51
+fhvhv,2026-03,PULocationID,22058358,0,2,265
+fhvhv,2026-03,DOLocationID,22058358,0,1,265
+fhvhv,2026-03,trip_miles,22058358,0,-0.0,1644.54
+fhvhv,2026-03,trip_time,22058358,0,0,39367
+fhvhv,2026-03,base_passenger_fare,22058358,0,-284.06,1256.88
+fhvhv,2026-03,tolls,22058358,0,-0.0,78.08
+fhvhv,2026-03,bcf,22058358,0,-0.0,35.62
+fhvhv,2026-03,sales_tax,22058358,0,-0.0,176.19
+fhvhv,2026-03,congestion_surcharge,22058358,0,-0.0,5.5
+fhvhv,2026-03,airport_fee,22058358,0,-0.0,9.0
+fhvhv,2026-03,tips,22058358,0,-0.0,267.19
+fhvhv,2026-03,driver_pay,22058358,0,-15.54,1520.34
+fhvhv,2026-03,shared_request_flag,22058358,0,,
+fhvhv,2026-03,shared_match_flag,22058358,0,,
+fhvhv,2026-03,access_a_ride_flag,22058358,0,,
+fhvhv,2026-03,wav_request_flag,22058358,0,,
+fhvhv,2026-03,wav_match_flag,22058358,0,,
+fhvhv,2026-03,cbd_congestion_fee,22058358,0,-0.0,4.5
+fhvhv,2026-04,hvfhs_license_num,20995953,0,,
+fhvhv,2026-04,dispatching_base_num,20995953,0,,
+fhvhv,2026-04,originating_base_num,20995953,5594175,,
+fhvhv,2026-04,request_datetime,20995953,0,2026-03-31 22:59:14,2026-05-01 00:40:00
+fhvhv,2026-04,on_scene_datetime,20995953,0,2026-03-31 23:11:25,2026-04-30 23:59:58
+fhvhv,2026-04,pickup_datetime,20995953,0,2026-04-01 00:00:00,2026-04-30 23:59:59
+fhvhv,2026-04,dropoff_datetime,20995953,0,2026-04-01 00:02:44,2026-05-01 02:40:34
+fhvhv,2026-04,PULocationID,20995953,0,1,265
+fhvhv,2026-04,DOLocationID,20995953,0,1,265
+fhvhv,2026-04,trip_miles,20995953,0,-0.0,1468.15
+fhvhv,2026-04,trip_time,20995953,0,0,43799
+fhvhv,2026-04,base_passenger_fare,20995953,0,-222.34,1445.92
+fhvhv,2026-04,tolls,20995953,0,-0.0,86.58
+fhvhv,2026-04,bcf,20995953,0,-0.0,38.41
+fhvhv,2026-04,sales_tax,20995953,0,-0.0,140.14
+fhvhv,2026-04,congestion_surcharge,20995953,0,-0.0,8.25
+fhvhv,2026-04,airport_fee,20995953,0,-0.0,7.85
+fhvhv,2026-04,tips,20995953,0,-0.0,261.31
+fhvhv,2026-04,driver_pay,20995953,0,-32.77,1104.01
+fhvhv,2026-04,shared_request_flag,20995953,0,,
+fhvhv,2026-04,shared_match_flag,20995953,0,,
+fhvhv,2026-04,access_a_ride_flag,20995953,0,,
+fhvhv,2026-04,wav_request_flag,20995953,0,,
+fhvhv,2026-04,wav_match_flag,20995953,0,,
+fhvhv,2026-04,cbd_congestion_fee,20995953,0,-0.0,4.5
+fhvhv,2026-05,hvfhs_license_num,22125744,0,,
+fhvhv,2026-05,dispatching_base_num,22125744,0,,
+fhvhv,2026-05,originating_base_num,22125744,6744246,,
+fhvhv,2026-05,request_datetime,22125744,0,2026-04-30 23:10:00,2026-06-01 00:31:00
+fhvhv,2026-05,on_scene_datetime,22125744,0,2026-04-30 23:10:54,2026-06-01 00:04:35
+fhvhv,2026-05,pickup_datetime,22125744,0,2026-05-01 00:00:00,2026-05-31 23:59:59
+fhvhv,2026-05,dropoff_datetime,22125744,0,2026-05-01 00:01:15,2026-06-01 03:09:05
+fhvhv,2026-05,PULocationID,22125744,0,1,265
+fhvhv,2026-05,DOLocationID,22125744,0,1,265
+fhvhv,2026-05,trip_miles,22125744,0,-0.0,382.195
+fhvhv,2026-05,trip_time,22125744,0,0,35782
+fhvhv,2026-05,base_passenger_fare,22125744,0,-216.08,1539.95
+fhvhv,2026-05,tolls,22125744,0,-0.0,88.25
+fhvhv,2026-05,bcf,22125744,0,-0.0,40.02
+fhvhv,2026-05,sales_tax,22125744,0,-0.0,144.15
+fhvhv,2026-05,congestion_surcharge,22125744,0,-0.0,5.5
+fhvhv,2026-05,airport_fee,22125744,0,-0.0,9.0
+fhvhv,2026-05,tips,22125744,0,-0.0,289.18
+fhvhv,2026-05,driver_pay,22125744,0,-16.79,1411.45
+fhvhv,2026-05,shared_request_flag,22125744,0,,
+fhvhv,2026-05,shared_match_flag,22125744,0,,
+fhvhv,2026-05,access_a_ride_flag,22125744,0,,
+fhvhv,2026-05,wav_request_flag,22125744,0,,
+fhvhv,2026-05,wav_match_flag,22125744,0,,
+fhvhv,2026-05,cbd_congestion_fee,22125744,0,-0.0,3.0
+fhvhv,2026-06,hvfhs_license_num,20775868,0,,
+fhvhv,2026-06,dispatching_base_num,20775868,0,,
+fhvhv,2026-06,originating_base_num,20775868,5495740,,
+fhvhv,2026-06,request_datetime,20775868,0,2026-05-31 23:10:00,2026-07-01 00:28:00
+fhvhv,2026-06,on_scene_datetime,20775868,0,2026-05-31 23:01:43,2026-07-01 00:07:39
+fhvhv,2026-06,pickup_datetime,20775868,0,2026-06-01 00:00:00,2026-06-30 23:59:59
+fhvhv,2026-06,dropoff_datetime,20775868,0,2026-06-01 00:02:25,2026-07-01 03:45:07
+fhvhv,2026-06,PULocationID,20775868,0,2,265
+fhvhv,2026-06,DOLocationID,20775868,0,1,265
+fhvhv,2026-06,trip_miles,20775868,0,-0.0,1626.5
+fhvhv,2026-06,trip_time,20775868,0,0,46571
+fhvhv,2026-06,base_passenger_fare,20775868,0,-189.62,1579.42
+fhvhv,2026-06,tolls,20775868,0,-0.0,82.98
+fhvhv,2026-06,bcf,20775868,0,-0.0,41.39
+fhvhv,2026-06,sales_tax,20775868,0,-0.0,142.72
+fhvhv,2026-06,congestion_surcharge,20775868,0,-0.0,5.5
+fhvhv,2026-06,airport_fee,20775868,0,-0.0,9.0
+fhvhv,2026-06,tips,20775868,0,-0.0,350.08
+fhvhv,2026-06,driver_pay,20775868,0,-30.52,1359.04
+fhvhv,2026-06,shared_request_flag,20775868,0,,
+fhvhv,2026-06,shared_match_flag,20775868,0,,
+fhvhv,2026-06,access_a_ride_flag,20775868,0,,
+fhvhv,2026-06,wav_request_flag,20775868,0,,
+fhvhv,2026-06,wav_match_flag,20775868,0,,
+fhvhv,2026-06,cbd_congestion_fee,20775868,0,-0.0,3.0
+fhvhv,2026-07,hvfhs_license_num,20921249,0,,
+fhvhv,2026-07,dispatching_base_num,20921249,0,,
+fhvhv,2026-07,originating_base_num,20921249,5682699,,
+fhvhv,2026-07,request_datetime,20921249,0,2026-06-29 14:40:33,2026-08-01 00:30:00
+fhvhv,2026-07,on_scene_datetime,20921249,0,2026-06-30 23:09:00,2026-07-31 23:59:58
+fhvhv,2026-07,pickup_datetime,20921249,0,2026-07-01 00:00:00,2026-07-31 23:59:59
+fhvhv,2026-07,dropoff_datetime,20921249,0,2026-07-01 00:02:11,2026-08-01 02:04:28
+fhvhv,2026-07,PULocationID,20921249,0,1,265
+fhvhv,2026-07,DOLocationID,20921249,0,1,265
+fhvhv,2026-07,trip_miles,20921249,0,-0.0,1431.47
+fhvhv,2026-07,trip_time,20921249,0,0,49332
+fhvhv,2026-07,base_passenger_fare,20921249,0,-225.21,1418.32
+fhvhv,2026-07,tolls,20921249,0,-0.0,136.31
+fhvhv,2026-07,bcf,20921249,0,-0.0,37.29
+fhvhv,2026-07,sales_tax,20921249,0,-0.0,119.34
+fhvhv,2026-07,congestion_surcharge,20921249,0,-0.0,2.75
+fhvhv,2026-07,airport_fee,20921249,0,-0.0,9.0
+fhvhv,2026-07,tips,20921249,0,-0.0,307.39
+fhvhv,2026-07,driver_pay,20921249,0,-18.2,1199.35
+fhvhv,2026-07,shared_request_flag,20921249,0,,
+fhvhv,2026-07,shared_match_flag,20921249,0,,
+fhvhv,2026-07,access_a_ride_flag,20921249,0,,
+fhvhv,2026-07,wav_request_flag,20921249,0,,
+fhvhv,2026-07,wav_match_flag,20921249,0,,
+fhvhv,2026-07,cbd_congestion_fee,20921249,0,-0.0,3.0
+fhvhv,2026-08,hvfhs_license_num,20493480,0,,
+fhvhv,2026-08,dispatching_base_num,20493480,0,,
+fhvhv,2026-08,originating_base_num,20493480,5669045,,
+fhvhv,2026-08,request_datetime,20493480,0,2026-07-31 23:10:00,2026-09-01 00:16:00
+fhvhv,2026-08,on_scene_datetime,20493480,1,2026-07-31 23:03:09,2026-08-31 23:59:58
+fhvhv,2026-08,pickup_datetime,20493480,0,2026-08-01 00:00:00,2026-08-31 23:59:59
+fhvhv,2026-08,dropoff_datetime,20493480,0,2026-08-01 00:02:31,2026-09-01 05:32:27
+fhvhv,2026-08,PULocationID,20493480,0,1,265
+fhvhv,2026-08,DOLocationID,20493480,0,1,265
+fhvhv,2026-08,trip_miles,20493480,0,-0.0,353.691
+fhvhv,2026-08,trip_time,20493480,0,0,43921
+fhvhv,2026-08,base_passenger_fare,20493480,0,-70.5,1697.23
+fhvhv,2026-08,tolls,20493480,0,-0.0,105.69
+fhvhv,2026-08,bcf,20493480,0,-0.0,38.19
+fhvhv,2026-08,sales_tax,20493480,0,-0.0,153.09
+fhvhv,2026-08,congestion_surcharge,20493480,0,-0.0,5.5
+fhvhv,2026-08,airport_fee,20493480,0,-0.0,9.0
+fhvhv,2026-08,tips,20493480,0,-0.0,259.2
+fhvhv,2026-08,driver_pay,20493480,0,-4.45,1211.03
+fhvhv,2026-08,shared_request_flag,20493480,0,,
+fhvhv,2026-08,shared_match_flag,20493480,0,,
+fhvhv,2026-08,access_a_ride_flag,20493480,0,,
+fhvhv,2026-08,wav_request_flag,20493480,0,,
+fhvhv,2026-08,wav_match_flag,20493480,0,,
+fhvhv,2026-08,cbd_congestion_fee,20493480,0,-0.0,3.0
+fhvhv,2026-09,hvfhs_license_num,20987681,0,,
+fhvhv,2026-09,dispatching_base_num,20987681,0,,
+fhvhv,2026-09,originating_base_num,20987681,5550108,,
+fhvhv,2026-09,request_datetime,20987681,0,2026-08-31 22:08:00,2026-10-01 00:25:00
+fhvhv,2026-09,on_scene_datetime,20987681,2,2026-08-31 22:34:13,2026-09-30 23:59:58
+fhvhv,2026-09,pickup_datetime,20987681,0,2026-09-01 00:00:00,2026-09-30 23:59:59
+fhvhv,2026-09,dropoff_datetime,20987681,0,2026-09-01 00:00:52,2026-10-01 05:16:08
+fhvhv,2026-09,PULocationID,20987681,0,1,265
+fhvhv,2026-09,DOLocationID,20987681,0,1,265
+fhvhv,2026-09,trip_miles,20987681,0,-0.0,445.073
+fhvhv,2026-09,trip_time,20987681,0,0,48029
+fhvhv,2026-09,base_passenger_fare,20987681,0,-64.94,1503.7
+fhvhv,2026-09,tolls,20987681,0,-0.0,87.14
+fhvhv,2026-09,bcf,20987681,0,-0.0,35.96
+fhvhv,2026-09,sales_tax,20987681,0,-0.0,114.9
+fhvhv,2026-09,congestion_surcharge,20987681,0,-0.0,5.5
+fhvhv,2026-09,airport_fee,20987681,0,-0.0,10.0
+fhvhv,2026-09,tips,20987681,0,-0.0,268.19
+fhvhv,2026-09,driver_pay,20987681,0,-20.25,1132.73
+fhvhv,2026-09,shared_request_flag,20987681,0,,
+fhvhv,2026-09,shared_match_flag,20987681,0,,
+fhvhv,2026-09,access_a_ride_flag,20987681,0,,
+fhvhv,2026-09,wav_request_flag,20987681,0,,
+fhvhv,2026-09,wav_match_flag,20987681,0,,
+fhvhv,2026-09,cbd_congestion_fee,20987681,0,-0.0,3.0
+yellow,2024-01,VendorID,2964624,,,
+yellow,2024-01,tpep_pickup_datetime,2964624,,,
+yellow,2024-01,tpep_dropoff_datetime,2964624,,,
+yellow,2024-01,passenger_count,2964624,,,
+yellow,2024-01,trip_distance,2964624,,,
+yellow,2024-01,RatecodeID,2964624,,,
+yellow,2024-01,store_and_fwd_flag,2964624,,,
+yellow,2024-01,PULocationID,2964624,,,
+yellow,2024-01,DOLocationID,2964624,,,
+yellow,2024-01,payment_type,2964624,,,
+yellow,2024-01,fare_amount,2964624,,,
+yellow,2024-01,extra,2964624,,,
+yellow,2024-01,mta_tax,2964624,,,
+yellow,2024-01,tip_amount,2964624,,,
+yellow,2024-01,tolls_amount,2964624,,,
+yellow,2024-01,improvement_surcharge,2964624,,,
+yellow,2024-01,total_amount,2964624,,,
+yellow,2024-01,congestion_surcharge,2964624,,,
+yellow,2024-01,Airport_fee,2964624,,,
+yellow,2024-02,VendorID,3007526,,,
+yellow,2024-02,tpep_pickup_datetime,3007526,,,
+yellow,2024-02,tpep_dropoff_datetime,3007526,,,
+yellow,2024-02,passenger_count,3007526,,,
+yellow,2024-02,trip_distance,3007526,,,
+yellow,2024-02,RatecodeID,3007526,,,
+yellow,2024-02,store_and_fwd_flag,3007526,,,
+yellow,2024-02,PULocationID,3007526,,,
+yellow,2024-02,DOLocationID,3007526,,,
+yellow,2024-02,payment_type,3007526,,,
+yellow,2024-02,fare_amount,3007526,,,
+yellow,2024-02,extra,3007526,,,
+yellow,2024-02,mta_tax,3007526,,,
+yellow,2024-02,tip_amount,3007526,,,
+yellow,2024-02,tolls_amount,3007526,,,
+yellow,2024-02,improvement_surcharge,3007526,,,
+yellow,2024-02,total_amount,3007526,,,
+yellow,2024-02,congestion_surcharge,3007526,,,
+yellow,2024-02,Airport_fee,3007526,,,
+yellow,2024-03,VendorID,3582628,,,
+yellow,2024-03,tpep_pickup_datetime,3582628,,,
+yellow,2024-03,tpep_dropoff_datetime,3582628,,,
+yellow,2024-03,passenger_count,3582628,,,
+yellow,2024-03,trip_distance,3582628,,,
+yellow,2024-03,RatecodeID,3582628,,,
+yellow,2024-03,store_and_fwd_flag,3582628,,,
+yellow,2024-03,PULocationID,3582628,,,
+yellow,2024-03,DOLocationID,3582628,,,
+yellow,2024-03,payment_type,3582628,,,
+yellow,2024-03,fare_amount,3582628,,,
+yellow,2024-03,extra,3582628,,,
+yellow,2024-03,mta_tax,3582628,,,
+yellow,2024-03,tip_amount,3582628,,,
+yellow,2024-03,tolls_amount,3582628,,,
+yellow,2024-03,improvement_surcharge,3582628,,,
+yellow,2024-03,total_amount,3582628,,,
+yellow,2024-03,congestion_surcharge,3582628,,,
+yellow,2024-03,Airport_fee,3582628,,,
+yellow,2024-04,VendorID,3514289,,,
+yellow,2024-04,tpep_pickup_datetime,3514289,,,
+yellow,2024-04,tpep_dropoff_datetime,3514289,,,
+yellow,2024-04,passenger_count,3514289,,,
+yellow,2024-04,trip_distance,3514289,,,
+yellow,2024-04,RatecodeID,3514289,,,
+yellow,2024-04,store_and_fwd_flag,3514289,,,
+yellow,2024-04,PULocationID,3514289,,,
+yellow,2024-04,DOLocationID,3514289,,,
+yellow,2024-04,payment_type,3514289,,,
+yellow,2024-04,fare_amount,3514289,,,
+yellow,2024-04,extra,3514289,,,
+yellow,2024-04,mta_tax,3514289,,,
+yellow,2024-04,tip_amount,3514289,,,
+yellow,2024-04,tolls_amount,3514289,,,
+yellow,2024-04,improvement_surcharge,3514289,,,
+yellow,2024-04,total_amount,3514289,,,
+yellow,2024-04,congestion_surcharge,3514289,,,
+yellow,2024-04,Airport_fee,3514289,,,
+yellow,2024-05,VendorID,3723833,,,
+yellow,2024-05,tpep_pickup_datetime,3723833,,,
+yellow,2024-05,tpep_dropoff_datetime,3723833,,,
+yellow,2024-05,passenger_count,3723833,,,
+yellow,2024-05,trip_distance,3723833,,,
+yellow,2024-05,RatecodeID,3723833,,,
+yellow,2024-05,store_and_fwd_flag,3723833,,,
+yellow,2024-05,PULocationID,3723833,,,
+yellow,2024-05,DOLocationID,3723833,,,
+yellow,2024-05,payment_type,3723833,,,
+yellow,2024-05,fare_amount,3723833,,,
+yellow,2024-05,extra,3723833,,,
+yellow,2024-05,mta_tax,3723833,,,
+yellow,2024-05,tip_amount,3723833,,,
+yellow,2024-05,tolls_amount,3723833,,,
+yellow,2024-05,improvement_surcharge,3723833,,,
+yellow,2024-05,total_amount,3723833,,,
+yellow,2024-05,congestion_surcharge,3723833,,,
+yellow,2024-05,Airport_fee,3723833,,,
+yellow,2024-06,VendorID,3539193,,,
+yellow,2024-06,tpep_pickup_datetime,3539193,,,
+yellow,2024-06,tpep_dropoff_datetime,3539193,,,
+yellow,2024-06,passenger_count,3539193,,,
+yellow,2024-06,trip_distance,3539193,,,
+yellow,2024-06,RatecodeID,3539193,,,
+yellow,2024-06,store_and_fwd_flag,3539193,,,
+yellow,2024-06,PULocationID,3539193,,,
+yellow,2024-06,DOLocationID,3539193,,,
+yellow,2024-06,payment_type,3539193,,,
+yellow,2024-06,fare_amount,3539193,,,
+yellow,2024-06,extra,3539193,,,
+yellow,2024-06,mta_tax,3539193,,,
+yellow,2024-06,tip_amount,3539193,,,
+yellow,2024-06,tolls_amount,3539193,,,
+yellow,2024-06,improvement_surcharge,3539193,,,
+yellow,2024-06,total_amount,3539193,,,
+yellow,2024-06,congestion_surcharge,3539193,,,
+yellow,2024-06,Airport_fee,3539193,,,
+yellow,2024-07,VendorID,3076903,,,
+yellow,2024-07,tpep_pickup_datetime,3076903,,,
+yellow,2024-07,tpep_dropoff_datetime,3076903,,,
+yellow,2024-07,passenger_count,3076903,,,
+yellow,2024-07,trip_distance,3076903,,,
+yellow,2024-07,RatecodeID,3076903,,,
+yellow,2024-07,store_and_fwd_flag,3076903,,,
+yellow,2024-07,PULocationID,3076903,,,
+yellow,2024-07,DOLocationID,3076903,,,
+yellow,2024-07,payment_type,3076903,,,
+yellow,2024-07,fare_amount,3076903,,,
+yellow,2024-07,extra,3076903,,,
+yellow,2024-07,mta_tax,3076903,,,
+yellow,2024-07,tip_amount,3076903,,,
+yellow,2024-07,tolls_amount,3076903,,,
+yellow,2024-07,improvement_surcharge,3076903,,,
+yellow,2024-07,total_amount,3076903,,,
+yellow,2024-07,congestion_surcharge,3076903,,,
+yellow,2024-07,Airport_fee,3076903,,,
+yellow,2024-08,VendorID,2979183,0,1,2
+yellow,2024-08,tpep_pickup_datetime,2979183,0,2009-01-01 00:02:52,2024-09-10 12:27:29
+yellow,2024-08,tpep_dropoff_datetime,2979183,0,2009-01-01 20:28:16,2024-09-10 19:45:57
+yellow,2024-08,passenger_count,2979183,258667,0,9
+yellow,2024-08,trip_distance,2979183,0,-0.0,327025.19
+yellow,2024-08,RatecodeID,2979183,258667,1,99
+yellow,2024-08,store_and_fwd_flag,2979183,258667,,
+yellow,2024-08,PULocationID,2979183,0,1,265
+yellow,2024-08,DOLocationID,2979183,0,1,265
+yellow,2024-08,payment_type,2979183,0,0,4
+yellow,2024-08,fare_amount,2979183,0,-1174.1,1386.2
+yellow,2024-08,extra,2979183,0,-7.5,14.25
+yellow,2024-08,mta_tax,2979183,0,-0.5,10.5
+yellow,2024-08,tip_amount,2979183,0,-90.0,523.95
+yellow,2024-08,tolls_amount,2979183,0,-116.7,131.0
+yellow,2024-08,improvement_surcharge,2979183,0,-1.0,1.0
+yellow,2024-08,total_amount,2979183,0,-1000.0,1404.83
+yellow,2024-08,congestion_surcharge,2979183,258667,-2.5,2.5
+yellow,2024-08,Airport_fee,2979183,258667,-1.75,1.75
+yellow,2024-09,VendorID,3633030,0,1,6
+yellow,2024-09,tpep_pickup_datetime,3633030,0,2008-12-31 23:03:46,2024-10-01 21:24:53
+yellow,2024-09,tpep_dropoff_datetime,3633030,0,2009-01-01 14:28:23,2024-10-02 17:28:37
+yellow,2024-09,passenger_count,3633030,483731,0,9
+yellow,2024-09,trip_distance,3633030,0,-0.0,330397.59
+yellow,2024-09,RatecodeID,3633030,483731,1,99
+yellow,2024-09,store_and_fwd_flag,3633030,483731,,
+yellow,2024-09,PULocationID,3633030,0,1,265
+yellow,2024-09,DOLocationID,3633030,0,1,265
+yellow,2024-09,payment_type,3633030,0,0,4
+yellow,2024-09,fare_amount,3633030,0,-999.0,1862.2
+yellow,2024-09,extra,3633030,0,-7.5,14.44
+yellow,2024-09,mta_tax,3633030,0,-0.5,10.5
+yellow,2024-09,tip_amount,3633030,0,-88.0,500.0
+yellow,2024-09,tolls_amount,3633030,0,-114.2,476.35
+yellow,2024-09,improvement_surcharge,3633030,0,-1.0,1.0
+yellow,2024-09,total_amount,3633030,0,-1000.0,1886.02
+yellow,2024-09,congestion_surcharge,3633030,483731,-2.5,2.5
+yellow,2024-09,Airport_fee,3633030,483731,-1.75,1.75
+yellow,2024-10,VendorID,3833771,0,1,6
+yellow,2024-10,tpep_pickup_datetime,3833771,0,2009-01-01 00:35:59,2024-11-14 18:30:00
+yellow,2024-10,tpep_dropoff_datetime,3833771,0,2009-01-01 01:29:28,2024-11-14 18:41:41
+yellow,2024-10,passenger_count,3833771,393895,0,9
+yellow,2024-10,trip_distance,3833771,0,-0.0,366343.04
+yellow,2024-10,RatecodeID,3833771,393895,1,99
+yellow,2024-10,store_and_fwd_flag,3833771,393895,,
+yellow,2024-10,PULocationID,3833771,0,1,265
+yellow,2024-10,DOLocationID,3833771,0,1,265
+yellow,2024-10,payment_type,3833771,0,0,4
+yellow,2024-10,fare_amount,3833771,0,-920.0,1680.2
+yellow,2024-10,extra,3833771,0,-7.5,16.0
+yellow,2024-10,mta_tax,3833771,0,-0.5,10.5
+yellow,2024-10,tip_amount,3833771,0,-67.45,500.0
+yellow,2024-10,tolls_amount,3833771,0,-76.38,150.0
+yellow,2024-10,improvement_surcharge,3833771,0,-1.0,2.0
+yellow,2024-10,total_amount,3833771,0,-901.0,1690.89
+yellow,2024-10,congestion_surcharge,3833771,393895,-2.5,2.5
+yellow,2024-10,Airport_fee,3833771,393895,-1.75,1.75
+yellow,2024-11,VendorID,3646369,0,1,6
+yellow,2024-11,tpep_pickup_datetime,3646369,0,2002-12-31 22:17:43,2024-12-01 22:04:33
+yellow,2024-11,tpep_dropoff_datetime,3646369,0,2002-12-31 22:23:55,2024-12-01 23:10:54
+yellow,2024-11,passenger_count,3646369,373674,0,9
+yellow,2024-11,trip_distance,3646369,0,-0.0,398608.62
+yellow,2024-11,RatecodeID,3646369,373674,1,99
+yellow,2024-11,store_and_fwd_flag,3646369,373674,,
+yellow,2024-11,PULocationID,3646369,0,1,265
+yellow,2024-11,DOLocationID,3646369,0,1,265
+yellow,2024-11,payment_type,3646369,0,0,4
+yellow,2024-11,fare_amount,3646369,0,-1458.3,335544.44
+yellow,2024-11,extra,3646369,0,-7.5,14.25
+yellow,2024-11,mta_tax,3646369,0,-0.5,41.3
+yellow,2024-11,tip_amount,3646369,0,-93.68,572.5
+yellow,2024-11,tolls_amount,3646369,0,-140.63,140.63
+yellow,2024-11,improvement_surcharge,3646369,0,-1.0,1.0
+yellow,2024-11,total_amount,3646369,0,-1477.68,335550.94
+yellow,2024-11,congestion_surcharge,3646369,373674,-2.5,2.5
+yellow,2024-11,Airport_fee,3646369,373674,-1.75,1.75
+yellow,2024-12,VendorID,3668371,0,1,7
+yellow,2024-12,tpep_pickup_datetime,3668371,0,2008-12-31 23:03:59,2025-03-23 20:42:06
+yellow,2024-12,tpep_dropoff_datetime,3668371,0,2009-01-01 00:30:36,2025-03-23 22:52:56
+yellow,2024-12,passenger_count,3668371,326291,0,9
+yellow,2024-12,trip_distance,3668371,0,-0.0,328827.63
+yellow,2024-12,RatecodeID,3668371,326291,1,99
+yellow,2024-12,store_and_fwd_flag,3668371,326291,,
+yellow,2024-12,PULocationID,3668371,0,1,265
+yellow,2024-12,DOLocationID,3668371,0,1,265
+yellow,2024-12,payment_type,3668371,0,0,4
+yellow,2024-12,fare_amount,3668371,0,-975.0,3033.1
+yellow,2024-12,extra,3668371,0,-9.25,14.25
+yellow,2024-12,mta_tax,3668371,0,-0.5,10.5
+yellow,2024-12,tip_amount,3668371,0,-80.0,471.0
+yellow,2024-12,tolls_amount,3668371,0,-70.38,120.15
+yellow,2024-12,improvement_surcharge,3668371,0,-1.0,1.0
+yellow,2024-12,total_amount,3668371,0,-951.0,3037.1
+yellow,2024-12,congestion_surcharge,3668371,326291,-2.5,2.5
+yellow,2024-12,Airport_fee,3668371,326291,-1.75,1.75
+yellow,2025-01,VendorID,3475226,0,1,7
+yellow,2025-01,tpep_pickup_datetime,3475226,0,2024-12-31 20:47:55,2025-02-01 00:00:44
+yellow,2025-01,tpep_dropoff_datetime,3475226,0,2024-12-18 07:52:40,2025-02-01 23:44:11
+yellow,2025-01,passenger_count,3475226,540149,0,9
+yellow,2025-01,trip_distance,3475226,0,-0.0,276423.57
+yellow,2025-01,RatecodeID,3475226,540149,1,99
+yellow,2025-01,store_and_fwd_flag,3475226,540149,,
+yellow,2025-01,PULocationID,3475226,0,1,265
+yellow,2025-01,DOLocationID,3475226,0,1,265
+yellow,2025-01,payment_type,3475226,0,0,5
+yellow,2025-01,fare_amount,3475226,0,-900.0,863372.12
+yellow,2025-01,extra,3475226,0,-7.5,15.0
+yellow,2025-01,mta_tax,3475226,0,-0.5,10.5
+yellow,2025-01,tip_amount,3475226,0,-86.0,400.0
+yellow,2025-01,tolls_amount,3475226,0,-126.94,170.94
+yellow,2025-01,improvement_surcharge,3475226,0,-1.0,1.0
+yellow,2025-01,total_amount,3475226,0,-901.0,863380.37
+yellow,2025-01,congestion_surcharge,3475226,540149,-2.5,2.5
+yellow,2025-01,Airport_fee,3475226,540149,-1.75,6.75
+yellow,2025-01,cbd_congestion_fee,3475226,0,-0.75,0.75
+yellow,2025-02,VendorID,3577543,0,1,7
+yellow,2025-02,tpep_pickup_datetime,3577543,0,2025-01-31 22:22:53,2025-03-01 00:06:32
+yellow,2025-02,tpep_dropoff_datetime,3577543,0,2025-01-31 22:30:00,2025-03-01 23:13:42
+yellow,2025-02,passenger_count,3577543,806937,0,9
+yellow,2025-02,trip_distance,3577543,0,-0.0,228782.51
+yellow,2025-02,RatecodeID,3577543,806937,1,99
+yellow,2025-02,store_and_fwd_flag,3577543,806937,,
+yellow,2025-02,PULocationID,3577543,0,1,265
+yellow,2025-02,DOLocationID,3577543,0,1,265
+yellow,2025-02,payment_type,3577543,0,0,4
+yellow,2025-02,fare_amount,3577543,0,-1807.6,132531.36
+yellow,2025-02,extra,3577543,0,-7.5,22.55
+yellow,2025-02,mta_tax,3577543,0,-0.5,10.5
+yellow,2025-02,tip_amount,3577543,0,-220.0,440.0
+yellow,2025-02,tolls_amount,3577543,0,-113.93,115.87
+yellow,2025-02,improvement_surcharge,3577543,0,-1.0,1.0
+yellow,2025-02,total_amount,3577543,0,-1832.85,132555.41
+yellow,2025-02,congestion_surcharge,3577543,806937,-2.5,2.5
+yellow,2025-02,Airport_fee,3577543,806937,-1.75,6.75
+yellow,2025-02,cbd_congestion_fee,3577543,0,-0.75,1.25
+yellow,2025-03,VendorID,4145257,0,1,7
+yellow,2025-03,tpep_pickup_datetime,4145257,0,2007-12-05 18:45:00,2025-04-01 00:00:17
+yellow,2025-03,tpep_dropoff_datetime,4145257,0,2007-12-05 19:02:00,2025-04-03 14:07:50
+yellow,2025-03,passenger_count,4145257,916663,0,9
+yellow,2025-03,trip_distance,4145257,0,-0.0,320136.29
+yellow,2025-03,RatecodeID,4145257,916663,1,99
+yellow,2025-03,store_and_fwd_flag,4145257,916663,,
+yellow,2025-03,PULocationID,4145257,0,1,265
+yellow,2025-03,DOLocationID,4145257,0,1,265
+yellow,2025-03,payment_type,4145257,0,0,4
+yellow,2025-03,fare_amount,4145257,0,-999.0,46263.88
+yellow,2025-03,extra,4145257,0,-9.25,13.5
+yellow,2025-03,mta_tax,4145257,0,-0.5,10.5
+yellow,2025-03,tip_amount,4145257,0,-92.09,290.0
+yellow,2025-03,tolls_amount,4145257,0,-142.17,916.87
+yellow,2025-03,improvement_surcharge,4145257,0,-1.0,1.0
+yellow,2025-03,total_amount,4145257,0,-1000.0,46269.44
+yellow,2025-03,congestion_surcharge,4145257,916663,-2.5,2.5
+yellow,2025-03,Airport_fee,4145257,916663,-1.75,6.75
+yellow,2025-03,cbd_congestion_fee,4145257,0,-0.75,1.5
+yellow,2025-04,VendorID,3970553,0,1,7
+yellow,2025-04,tpep_pickup_datetime,3970553,0,2025-03-31 23:45:01,2025-05-01 00:48:13
+yellow,2025-04,tpep_dropoff_datetime,3970553,0,2025-03-31 23:54:54,2025-05-01 21:42:14
+yellow,2025-04,passenger_count,3970553,745730,0,9
+yellow,2025-04,trip_distance,3970553,0,-0.0,386088.43
+yellow,2025-04,RatecodeID,3970553,745730,1,99
+yellow,2025-04,store_and_fwd_flag,3970553,745730,,
+yellow,2025-04,PULocationID,3970553,0,1,265
+yellow,2025-04,DOLocationID,3970553,0,1,265
+yellow,2025-04,payment_type,3970553,0,0,4
+yellow,2025-04,fare_amount,3970553,0,-1777.5,1777.5
+yellow,2025-04,extra,3970553,0,-10.0,25.0
+yellow,2025-04,mta_tax,3970553,0,-0.5,10.5
+yellow,2025-04,tip_amount,3970553,0,-75.0,525.0
+yellow,2025-04,tolls_amount,3970553,0,-122.99,122.99
+yellow,2025-04,improvement_surcharge,3970553,0,-1.0,1.0
+yellow,2025-04,total_amount,3970553,0,-1793.37,1793.37
+yellow,2025-04,congestion_surcharge,3970553,745730,-2.5,2.5
+yellow,2025-04,Airport_fee,3970553,745730,-1.75,6.75
+yellow,2025-04,cbd_congestion_fee,3970553,0,-0.75,0.75
+yellow,2025-05,VendorID,4591845,0,1,7
+yellow,2025-05,tpep_pickup_datetime,4591845,0,2009-01-01 00:20:39,2025-06-01 00:04:31
+yellow,2025-05,tpep_dropoff_datetime,4591845,0,2009-01-01 00:20:49,2025-06-04 11:17:10
+yellow,2025-05,passenger_count,4591845,1196176,0,9
+yellow,2025-05,trip_distance,4591845,0,-0.0,263103.98
+yellow,2025-05,RatecodeID,4591845,1196176,1,99
+yellow,2025-05,store_and_fwd_flag,4591845,1196176,,
+yellow,2025-05,PULocationID,4591845,0,1,265
+yellow,2025-05,DOLocationID,4591845,0,1,265
+yellow,2025-05,payment_type,4591845,0,0,4
+yellow,2025-05,fare_amount,4591845,0,-998.0,1583.6
+yellow,2025-05,extra,4591845,0,-17.39,133.6
+yellow,2025-05,mta_tax,4591845,0,-0.5,22.14
+yellow,2025-05,tip_amount,4591845,0,-90.44,443.21
+yellow,2025-05,tolls_amount,4591845,0,-148.17,148.17
+yellow,2025-05,improvement_surcharge,4591845,0,-1.0,1.0
+yellow,2025-05,total_amount,4591845,0,-1147.17,1614.29
+yellow,2025-05,congestion_surcharge,4591845,1196176,-2.5,2.5
+yellow,2025-05,Airport_fee,4591845,1196176,-1.75,6.75
+yellow,2025-05,cbd_congestion_fee,4591845,0,-0.75,1.25
+yellow,2025-06,VendorID,4322960,0,1,7
+yellow,2025-06,tpep_pickup_datetime,4322960,0,2025-05-31 22:34:26,2025-06-30 23:59:59
+yellow,2025-06,tpep_dropoff_datetime,4322960,0,2025-05-31 22:43:36,2025-07-01 22:36:42
+yellow,2025-06,passenger_count,4322960,1212946,0,9
+yellow,2025-06,trip_distance,4322960,0,-0.0,261262.39
+yellow,2025-06,RatecodeID,4322960,1212946,1,99
+yellow,2025-06,store_and_fwd_flag,4322960,1212946,,
+yellow,2025-06,PULocationID,4322960,0,1,265
+yellow,2025-06,DOLocationID,4322960,0,1,265
+yellow,2025-06,payment_type,4322960,0,0,5
+yellow,2025-06,fare_amount,4322960,0,-990.0,325478.05
+yellow,2025-06,extra,4322960,0,-7.5,42.46
+yellow,2025-06,mta_tax,4322960,0,-21.74,10.5
+yellow,2025-06,tip_amount,4322960,0,-70.07,960.94
+yellow,2025-06,tolls_amount,4322960,0,-109.06,716.05
+yellow,2025-06,improvement_surcharge,4322960,0,-1.0,1.0
+yellow,2025-06,total_amount,4322960,0,-994.25,325528.45
+yellow,2025-06,congestion_surcharge,4322960,1212946,-2.5,2.5
+yellow,2025-06,Airport_fee,4322960,1212946,-1.75,6.75
+yellow,2025-06,cbd_congestion_fee,4322960,0,-0.75,1.25
+yellow,2025-07,VendorID,3898963,0,1,7
+yellow,2025-07,tpep_pickup_datetime,3898963,0,2009-01-01 08:52:26,2025-07-31 23:59:59
+yellow,2025-07,tpep_dropoff_datetime,3898963,0,2009-01-01 10:00:26,2025-08-03 17:03:02
+yellow,2025-07,passenger_count,3898963,1038755,0,9
+yellow,2025-07,trip_distance,3898963,0,-0.0,397994.37
+yellow,2025-07,RatecodeID,3898963,1038755,1,99
+yellow,2025-07,store_and_fwd_flag,3898963,1038755,,
+yellow,2025-07,PULocationID,3898963,0,1,265
+yellow,2025-07,DOLocationID,3898963,0,1,265
+yellow,2025-07,payment_type,3898963,0,0,4
+yellow,2025-07,fare_amount,3898963,0,-1591.3,2495.0
+yellow,2025-07,extra,3898963,0,-7.5,15.0
+yellow,2025-07,mta_tax,3898963,0,-0.5,5243.38
+yellow,2025-07,tip_amount,3898963,0,-52.75,500.0
+yellow,2025-07,tolls_amount,3898963,0,-112.84,204.18
+yellow,2025-07,improvement_surcharge,3898963,0,-1.0,1.0
+yellow,2025-07,total_amount,3898963,0,-1634.75,5297.87
+yellow,2025-07,congestion_surcharge,3898963,1038755,-2.5,2.5
+yellow,2025-07,Airport_fee,3898963,1038755,-1.75,6.75
+yellow,2025-07,cbd_congestion_fee,3898963,0,-0.75,1.5
+yellow,2025-08,VendorID,3574091,0,1,7
+yellow,2025-08,tpep_pickup_datetime,3574091,0,2009-01-01 12:52:15,2025-09-01 00:00:29
+yellow,2025-08,tpep_dropoff_datetime,3574091,0,2009-01-01 13:12:15,2025-09-02 08:17:29
+yellow,2025-08,passenger_count,3574091,886234,0,9
+yellow,2025-08,trip_distance,3574091,0,-0.0,274082.38
+yellow,2025-08,RatecodeID,3574091,886234,1,99
+yellow,2025-08,store_and_fwd_flag,3574091,886234,,
+yellow,2025-08,PULocationID,3574091,0,1,265
+yellow,2025-08,DOLocationID,3574091,0,1,265
+yellow,2025-08,payment_type,3574091,0,0,4
+yellow,2025-08,fare_amount,3574091,0,-1143.3,2092.5
+yellow,2025-08,extra,3574091,0,-7.5,15.75
+yellow,2025-08,mta_tax,3574091,0,-0.5,10.5
+yellow,2025-08,tip_amount,3574091,0,-85.29,500.0
+yellow,2025-08,tolls_amount,3574091,0,-90.0,116.05
+yellow,2025-08,improvement_surcharge,3574091,0,-1.0,1.0
+yellow,2025-08,total_amount,3574091,0,-1151.23,2123.44
+yellow,2025-08,congestion_surcharge,3574091,886234,-2.5,2.5
+yellow,2025-08,Airport_fee,3574091,886234,-1.75,6.75
+yellow,2025-08,cbd_congestion_fee,3574091,0,-0.75,0.75
+yellow,2025-09,VendorID,4251015,0,1,7
+yellow,2025-09,tpep_pickup_datetime,4251015,0,2025-08-31 23:45:38,2025-10-01 00:00:11
+yellow,2025-09,tpep_dropoff_datetime,4251015,0,2025-08-31 23:46:43,2025-10-03 14:49:31
+yellow,2025-09,passenger_count,4251015,1067195,0,8
+yellow,2025-09,trip_distance,4251015,0,-0.0,318608.57
+yellow,2025-09,RatecodeID,4251015,1067195,1,99
+yellow,2025-09,store_and_fwd_flag,4251015,1067195,,
+yellow,2025-09,PULocationID,4251015,0,1,265
+yellow,2025-09,DOLocationID,4251015,0,1,265
+yellow,2025-09,payment_type,4251015,0,0,4
+yellow,2025-09,fare_amount,4251015,0,-998.0,323800.27
+yellow,2025-09,extra,4251015,0,-7.5,38.61
+yellow,2025-09,mta_tax,4251015,0,-0.5,10.5
+yellow,2025-09,tip_amount,4251015,0,-88.55,400.0
+yellow,2025-09,tolls_amount,4251015,0,-109.06,134.06
+yellow,2025-09,improvement_surcharge,4251015,0,-1.0,1.0
+yellow,2025-09,total_amount,4251015,0,-1002.25,323820.17
+yellow,2025-09,congestion_surcharge,4251015,1067195,-2.5,2.5
+yellow,2025-09,Airport_fee,4251015,1067195,-1.75,6.75
+yellow,2025-09,cbd_congestion_fee,4251015,0,-0.75,1.75
+yellow,2025-10,VendorID,4428699,0,1,7
+yellow,2025-10,tpep_pickup_datetime,4428699,0,2025-09-30 22:54:51,2025-11-01 00:32:12
+yellow,2025-10,tpep_dropoff_datetime,4428699,0,2025-09-30 23:04:41,2025-11-03 09:38:20
+yellow,2025-10,passenger_count,4428699,990887,0,9
+yellow,2025-10,trip_distance,4428699,0,-0.0,276333.48
+yellow,2025-10,RatecodeID,4428699,990887,1,99
+yellow,2025-10,store_and_fwd_flag,4428699,990887,,
+yellow,2025-10,PULocationID,4428699,0,1,265
+yellow,2025-10,DOLocationID,4428699,0,1,265
+yellow,2025-10,payment_type,4428699,0,0,4
+yellow,2025-10,fare_amount,4428699,0,-800.0,1071.9
+yellow,2025-10,extra,4428699,0,-7.5,23.69
+yellow,2025-10,mta_tax,4428699,0,-0.5,10.5
+yellow,2025-10,tip_amount,4428699,0,-90.0,550.0
+yellow,2025-10,tolls_amount,4428699,0,-95.0,141.18
+yellow,2025-10,improvement_surcharge,4428699,0,-1.0,1.0
+yellow,2025-10,total_amount,4428699,0,-801.0,1104.59
+yellow,2025-10,congestion_surcharge,4428699,990887,-2.5,2.5
+yellow,2025-10,Airport_fee,4428699,990887,-1.75,6.75
+yellow,2025-10,cbd_congestion_fee,4428699,0,-0.75,0.75
+yellow,2025-11,VendorID,4181444,0,1,7
+yellow,2025-11,tpep_pickup_datetime,4181444,0,2008-12-31 23:04:21,2025-11-30 23:59:59
+yellow,2025-11,tpep_dropoff_datetime,4181444,0,2008-12-31 23:32:25,2025-12-01 21:41:00
+yellow,2025-11,passenger_count,4181444,1014740,0,8
+yellow,2025-11,trip_distance,4181444,0,-0.0,256067.65
+yellow,2025-11,RatecodeID,4181444,1014740,1,99
+yellow,2025-11,store_and_fwd_flag,4181444,1014740,,
+yellow,2025-11,PULocationID,4181444,0,1,265
+yellow,2025-11,DOLocationID,4181444,0,1,265
+yellow,2025-11,payment_type,4181444,0,0,4
+yellow,2025-11,fare_amount,4181444,0,-1508.7,1508.7
+yellow,2025-11,extra,4181444,0,-8.5,15.0
+yellow,2025-11,mta_tax,4181444,0,-0.5,10.5
+yellow,2025-11,tip_amount,4181444,0,-333.33,575.0
+yellow,2025-11,tolls_amount,4181444,0,-115.05,300.0
+yellow,2025-11,improvement_surcharge,4181444,0,-1.0,2.5
+yellow,2025-11,total_amount,4181444,0,-1514.45,1514.45
+yellow,2025-11,congestion_surcharge,4181444,1014740,-2.5,2.5
+yellow,2025-11,Airport_fee,4181444,1014740,-1.75,6.75
+yellow,2025-11,cbd_congestion_fee,4181444,0,-0.75,0.75
+yellow,2025-12,VendorID,4305006,0,1,7
+yellow,2025-12,tpep_pickup_datetime,4305006,0,2025-11-30 20:48:56,2025-12-31 23:59:59
+yellow,2025-12,tpep_dropoff_datetime,4305006,0,2025-11-30 20:57:48,2026-01-05 13:00:34
+yellow,2025-12,passenger_count,4305006,1195482,0,9
+yellow,2025-12,trip_distance,4305006,0,-0.0,322576.17
+yellow,2025-12,RatecodeID,4305006,1195482,1,99
+yellow,2025-12,store_and_fwd_flag,4305006,1195482,,
+yellow,2025-12,PULocationID,4305006,0,1,265
+yellow,2025-12,DOLocationID,4305006,0,1,265
+yellow,2025-12,payment_type,4305006,0,0,4
+yellow,2025-12,fare_amount,4305006,0,-1377.1,2157.6
+yellow,2025-12,extra,4305006,0,-7.5,15.0
+yellow,2025-12,mta_tax,4305006,0,-0.5,96.0
+yellow,2025-12,tip_amount,4305006,0,-96.5,800.0
+yellow,2025-12,tolls_amount,4305006,0,-106.93,106.93
+yellow,2025-12,improvement_surcharge,4305006,0,-1.0,1.0
+yellow,2025-12,total_amount,4305006,0,-1382.85,2162.35
+yellow,2025-12,congestion_surcharge,4305006,1195482,-2.5,2.5
+yellow,2025-12,Airport_fee,4305006,1195482,-1.75,6.75
+yellow,2025-12,cbd_congestion_fee,4305006,0,-0.75,0.75
+yellow,2026-01,VendorID,3724889,0,1,7
+yellow,2026-01,tpep_pickup_datetime,3724889,0,2025-12-31 23:57:29,2026-02-01 00:45:01
+yellow,2026-01,tpep_dropoff_datetime,3724889,0,2025-12-31 23:57:32,2026-02-01 23:35:31
+yellow,2026-01,passenger_count,3724889,1088058,0,9
+yellow,2026-01,trip_distance,3724889,0,-0.0,269097.48
+yellow,2026-01,RatecodeID,3724889,1088058,1,99
+yellow,2026-01,store_and_fwd_flag,3724889,1088058,,
+yellow,2026-01,PULocationID,3724889,0,1,265
+yellow,2026-01,DOLocationID,3724889,0,1,265
+yellow,2026-01,payment_type,3724889,0,0,4
+yellow,2026-01,fare_amount,3724889,0,-2555.2,2555.2
+yellow,2026-01,extra,3724889,0,-7.5,17.46
+yellow,2026-01,mta_tax,3724889,0,-0.5,4.75
+yellow,2026-01,tip_amount,3724889,0,-88.88,766.0
+yellow,2026-01,tolls_amount,3724889,0,-94.5,122.22
+yellow,2026-01,improvement_surcharge,3724889,0,-1.0,1.0
+yellow,2026-01,total_amount,3724889,0,-2560.2,2560.2
+yellow,2026-01,congestion_surcharge,3724889,1088058,-2.5,2.5
+yellow,2026-01,Airport_fee,3724889,1088058,-1.75,26.75
+yellow,2026-01,cbd_congestion_fee,3724889,0,-0.75,0.75
+yellow,2026-02,VendorID,3399866,0,1,7
+yellow,2026-02,tpep_pickup_datetime,3399866,0,2026-01-31 23:31:23,2026-03-01 00:51:48
+yellow,2026-02,tpep_dropoff_datetime,3399866,0,2026-01-31 23:36:52,2026-03-01 23:11:29
+yellow,2026-02,passenger_count,3399866,1023317,0,9
+yellow,2026-02,trip_distance,3399866,0,-0.0,328522.2
+yellow,2026-02,RatecodeID,3399866,1023317,1,99
+yellow,2026-02,store_and_fwd_flag,3399866,1023317,,
+yellow,2026-02,PULocationID,3399866,0,1,265
+yellow,2026-02,DOLocationID,3399866,0,1,265
+yellow,2026-02,payment_type,3399866,0,0,4
+yellow,2026-02,fare_amount,3399866,0,-2084.1,2084.1
+yellow,2026-02,extra,3399866,0,-7.5,20.71
+yellow,2026-02,mta_tax,3399866,0,-0.5,4.75
+yellow,2026-02,tip_amount,3399866,0,-68.0,500.0
+yellow,2026-02,tolls_amount,3399866,0,-111.79,111.79
+yellow,2026-02,improvement_surcharge,3399866,0,-1.0,1.0
+yellow,2026-02,total_amount,3399866,0,-2088.85,2088.85
+yellow,2026-02,congestion_surcharge,3399866,1023317,-2.5,2.5
+yellow,2026-02,Airport_fee,3399866,1023317,-1.75,26.75
+yellow,2026-02,cbd_congestion_fee,3399866,0,-0.75,0.75
+yellow,2026-03,VendorID,3952451,0,1,7
+yellow,2026-03,tpep_pickup_datetime,3952451,0,2008-12-31 23:03:20,2026-04-01 00:06:25
+yellow,2026-03,tpep_dropoff_datetime,3952451,0,2009-01-01 00:07:36,2026-04-02 16:03:47
+yellow,2026-03,passenger_count,3952451,945748,0,8
+yellow,2026-03,trip_distance,3952451,0,-0.0,288381.68
+yellow,2026-03,RatecodeID,3952451,945748,1,99
+yellow,2026-03,store_and_fwd_flag,3952451,945748,,
+yellow,2026-03,PULocationID,3952451,0,1,265
+yellow,2026-03,DOLocationID,3952451,0,1,265
+yellow,2026-03,payment_type,3952451,0,0,4
+yellow,2026-03,fare_amount,3952451,0,-990.0,1843.3
+yellow,2026-03,extra,3952451,0,-7.5,17.46
+yellow,2026-03,mta_tax,3952451,0,-0.5,4.75
+yellow,2026-03,tip_amount,3952451,0,-75.75,397.0
+yellow,2026-03,tolls_amount,3952451,0,-111.79,1400.0
+yellow,2026-03,improvement_surcharge,3952451,0,-1.0,1.0
+yellow,2026-03,total_amount,3952451,0,-1022.46,1850.55
+yellow,2026-03,congestion_surcharge,3952451,945748,-2.5,2.5
+yellow,2026-03,Airport_fee,3952451,945748,-2.0,27.0
+yellow,2026-03,cbd_congestion_fee,3952451,0,-0.75,0.75
+yellow,2026-04,VendorID,3831240,0,1,7
+yellow,2026-04,tpep_pickup_datetime,3831240,0,2001-01-01 09:23:58,2026-05-01 00:01:28
+yellow,2026-04,tpep_dropoff_datetime,3831240,0,2001-01-01 16:09:38,2026-05-02 12:06:09
+yellow,2026-04,passenger_count,3831240,799786,0,9
+yellow,2026-04,trip_distance,3831240,0,-0.0,281576.08
+yellow,2026-04,RatecodeID,3831240,799786,1,99
+yellow,2026-04,store_and_fwd_flag,3831240,799786,,
+yellow,2026-04,PULocationID,3831240,0,1,265
+yellow,2026-04,DOLocationID,3831240,0,1,265
+yellow,2026-04,payment_type,3831240,0,0,4
+yellow,2026-04,fare_amount,3831240,0,-1274.9,1442.2
+yellow,2026-04,extra,3831240,0,-7.5,15.25
+yellow,2026-04,mta_tax,3831240,0,-0.5,10.5
+yellow,2026-04,tip_amount,3831240,0,-222.0,449.5
+yellow,2026-04,tolls_amount,3831240,0,-55.55,516.79
+yellow,2026-04,improvement_surcharge,3831240,0,-1.0,1.0
+yellow,2026-04,total_amount,3831240,0,-1278.4,1452.66
+yellow,2026-04,congestion_surcharge,3831240,799786,-2.5,2.5
+yellow,2026-04,Airport_fee,3831240,799786,-2.0,27.0
+yellow,2026-04,cbd_congestion_fee,3831240,0,-0.75,0.75
+yellow,2026-05,VendorID,4090836,0,1,7
+yellow,2026-05,tpep_pickup_datetime,4090836,0,2008-12-31 23:05:53,2026-06-01 00:20:35
+yellow,2026-05,tpep_dropoff_datetime,4090836,0,2009-01-01 17:08:07,2026-06-02 12:53:42
+yellow,2026-05,passenger_count,4090836,955371,0,9
+yellow,2026-05,trip_distance,4090836,0,-0.0,307491.47
+yellow,2026-05,RatecodeID,4090836,955371,1,99
+yellow,2026-05,store_and_fwd_flag,4090836,955371,,
+yellow,2026-05,PULocationID,4090836,0,1,265
+yellow,2026-05,DOLocationID,4090836,0,1,265
+yellow,2026-05,payment_type,4090836,0,0,4
+yellow,2026-05,fare_amount,4090836,0,-950.0,5525.99
+yellow,2026-05,extra,4090836,0,-7.5,15.25
+yellow,2026-05,mta_tax,4090836,0,-0.5,4.75
+yellow,2026-05,tip_amount,4090836,0,-47.1,239.0
+yellow,2026-05,tolls_amount,4090836,0,-51.0,145.6
+yellow,2026-05,improvement_surcharge,4090836,0,-1.0,2.5
+yellow,2026-05,total_amount,4090836,0,-951.0,5530.74
+yellow,2026-05,congestion_surcharge,4090836,955371,-2.5,2.5
+yellow,2026-05,Airport_fee,4090836,955371,-2.0,27.0
+yellow,2026-05,cbd_congestion_fee,4090836,0,-0.75,0.75
+yellow,2026-06,VendorID,3837248,0,1,7
+yellow,2026-06,tpep_pickup_datetime,3837248,0,2008-12-31 23:03:25,2026-06-30 23:59:59
+yellow,2026-06,tpep_dropoff_datetime,3837248,0,2009-01-01 14:28:05,2026-07-01 22:33:25
+yellow,2026-06,passenger_count,3837248,1013500,0,9
+yellow,2026-06,trip_distance,3837248,0,-0.0,311565.39
+yellow,2026-06,RatecodeID,3837248,1013500,1,99
+yellow,2026-06,store_and_fwd_flag,3837248,1013500,,
+yellow,2026-06,PULocationID,3837248,0,1,265
+yellow,2026-06,DOLocationID,3837248,0,1,265
+yellow,2026-06,payment_type,3837248,0,0,5
+yellow,2026-06,fare_amount,3837248,0,-1683.7,7045.0
+yellow,2026-06,extra,3837248,0,-7.5,244.35
+yellow,2026-06,mta_tax,3837248,0,-0.5,6.0
+yellow,2026-06,tip_amount,3837248,0,-81.97,333.33
+yellow,2026-06,tolls_amount,3837248,0,-129.48,1210.79
+yellow,2026-06,improvement_surcharge,3837248,0,-1.0,1.0
+yellow,2026-06,total_amount,3837248,0,-1815.18,7053.5
+yellow,2026-06,congestion_surcharge,3837248,1013500,-2.5,2.5
+yellow,2026-06,Airport_fee,3837248,1013500,-2.0,27.0
+yellow,2026-06,cbd_congestion_fee,3837248,0,-0.75,0.75
+yellow,2026-06,request_source,3837248,2824068,,
+yellow,2026-07,VendorID,3530109,0,1,7
+yellow,2026-07,tpep_pickup_datetime,3530109,0,2008-12-30 23:06:00,2026-08-05 20:54:00
+yellow,2026-07,tpep_dropoff_datetime,3530109,0,2008-12-30 23:15:45,2026-08-05 21:04:08
+yellow,2026-07,passenger_count,3530109,969727,0,6
+yellow,2026-07,trip_distance,3530109,0,-0.0,318129.1
+yellow,2026-07,RatecodeID,3530109,969727,1,99
+yellow,2026-07,store_and_fwd_flag,3530109,969727,,
+yellow,2026-07,PULocationID,3530109,0,1,265
+yellow,2026-07,DOLocationID,3530109,0,1,265
+yellow,2026-07,payment_type,3530109,0,0,4
+yellow,2026-07,fare_amount,3530109,0,-980.0,6466.6
+yellow,2026-07,extra,3530109,0,-7.5,38.55
+yellow,2026-07,mta_tax,3530109,0,-0.5,11.5
+yellow,2026-07,tip_amount,3530109,0,-80.0,202.0
+yellow,2026-07,tolls_amount,3530109,0,-70.0,106.71
+yellow,2026-07,improvement_surcharge,3530109,0,-1.0,1.0
+yellow,2026-07,total_amount,3530109,0,-981.0,6471.35
+yellow,2026-07,congestion_surcharge,3530109,969727,-2.5,2.75
+yellow,2026-07,Airport_fee,3530109,969727,-2.0,27.0
+yellow,2026-07,cbd_congestion_fee,3530109,0,-0.75,0.75
+yellow,2026-07,request_source,3530109,2560692,,
+yellow,2026-08,VendorID,3336716,0,1,7
+yellow,2026-08,tpep_pickup_datetime,3336716,0,2009-01-01 14:39:49,2026-08-31 23:59:59
+yellow,2026-08,tpep_dropoff_datetime,3336716,0,2009-01-01 15:03:32,2026-09-01 20:16:00
+yellow,2026-08,passenger_count,3336716,921181,0,8
+yellow,2026-08,trip_distance,3336716,0,-0.0,223198.74
+yellow,2026-08,RatecodeID,3336716,921181,1,99
+yellow,2026-08,store_and_fwd_flag,3336716,921181,,
+yellow,2026-08,PULocationID,3336716,0,1,265
+yellow,2026-08,DOLocationID,3336716,0,1,265
+yellow,2026-08,payment_type,3336716,0,0,4
+yellow,2026-08,fare_amount,3336716,0,-1849.6,5525.99
+yellow,2026-08,extra,3336716,0,-7.5,23.25
+yellow,2026-08,mta_tax,3336716,0,-0.5,11.5
+yellow,2026-08,tip_amount,3336716,0,-90.0,444.44
+yellow,2026-08,tolls_amount,3336716,0,-106.46,616.79
+yellow,2026-08,improvement_surcharge,3336716,0,-1.0,4.0
+yellow,2026-08,total_amount,3336716,0,-1866.89,5530.74
+yellow,2026-08,congestion_surcharge,3336716,921181,-2.5,2.75
+yellow,2026-08,Airport_fee,3336716,921181,-2.0,27.0
+yellow,2026-08,cbd_congestion_fee,3336716,0,-0.75,0.75
+yellow,2026-08,request_source,3336716,2415867,,
+yellow,2026-09,VendorID,3876044,0,1,7
+yellow,2026-09,tpep_pickup_datetime,3876044,0,2009-01-01 09:32:44,2026-10-07 07:40:40
+yellow,2026-09,tpep_dropoff_datetime,3876044,0,2009-01-01 10:22:44,2026-10-07 07:59:16
+yellow,2026-09,passenger_count,3876044,1190413,0,8
+yellow,2026-09,trip_distance,3876044,0,-0.0,232644.8
+yellow,2026-09,RatecodeID,3876044,1190413,1,99
+yellow,2026-09,store_and_fwd_flag,3876044,1190413,,
+yellow,2026-09,PULocationID,3876044,0,1,265
+yellow,2026-09,DOLocationID,3876044,0,1,265
+yellow,2026-09,payment_type,3876044,0,0,5
+yellow,2026-09,fare_amount,3876044,0,-1800.0,9999.7
+yellow,2026-09,extra,3876044,0,-7.5,42.43
+yellow,2026-09,mta_tax,3876044,0,-0.5,11.5
+yellow,2026-09,tip_amount,3876044,0,-94.1,220.3
+yellow,2026-09,tolls_amount,3876044,0,-80.0,180.0
+yellow,2026-09,improvement_surcharge,3876044,0,-1.0,1.0
+yellow,2026-09,total_amount,3876044,0,-1801.0,10003.7
+yellow,2026-09,congestion_surcharge,3876044,1190413,-2.5,2.75
+yellow,2026-09,Airport_fee,3876044,1190413,-2.0,27.0
+yellow,2026-09,cbd_congestion_fee,3876044,0,-0.75,0.75
+yellow,2026-09,request_source,3876044,2685952,,

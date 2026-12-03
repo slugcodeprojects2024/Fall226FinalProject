@@ -1,0 +1,9 @@
+mode,wav_request_flag,wav_match_flag,trips
+uber,Y,Y,43937
+uber,Y,N,0
+uber,N,Y,1821869
+uber,N,N,13546749
+lyft,Y,Y,25018
+lyft,Y,N,0
+lyft,N,Y,376980
+lyft,N,N,5173128
