@@ -18,3 +18,8 @@ __pycache__/
 
 # OS
 .DS_Store
+data/
+mlruns/
+train.log
+nohup.out
+*.zip
