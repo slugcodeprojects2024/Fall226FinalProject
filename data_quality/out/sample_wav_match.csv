@@ -1,0 +1,7 @@
+mode,wav_request,wav_match,trips
+lyft,False,False,3141907
+lyft,False,True,292032
+lyft,True,True,11900
+uber,False,False,8476852
+uber,False,True,891671
+uber,True,True,25391

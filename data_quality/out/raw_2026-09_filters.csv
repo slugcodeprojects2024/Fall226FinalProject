@@ -1,0 +1,22 @@
+file,check,rows,pct_of_rows
+yellow,pickup outside the file's month,22,0.000567589016017362
+yellow,"miles 0, negative or missing",147158,3.7966029281401346
+yellow,duration not between 0 and 180 min,49054,1.265568708714349
+yellow,fare negative or missing,14190,0.36609491533119853
+yellow,rider cost negative or missing,14697,0.3791752622003259
+yellow,zone outside 1-263,25940,0.669239048885926
+yellow,of which: drop-off outside NYC (zone 265),19382,0.5000459231112959
+yellow,fare_amount < 0,14190,0.36609491533119853
+yellow,total_amount < 0,14688,0.37894306669377337
+yellow,dropped (any of the above),231464,5.971655636520122
+Uber and Lyft,not Uber or Lyft,0,0.0
+Uber and Lyft,pickup outside the file's month,0,0.0
+Uber and Lyft,"miles 0, negative or missing",2793,0.013307806612841123
+Uber and Lyft,duration not between 0 and 180 min,1409,0.0067134620542402944
+Uber and Lyft,fare negative or missing,2561,0.01220239625330688
+Uber and Lyft,rider cost negative or missing,1079,0.005141111111799345
+Uber and Lyft,zone outside 1-263,1007202,4.799015193722451
+Uber and Lyft,of which: drop-off outside NYC (zone 265),1006043,4.793492906624605
+Uber and Lyft,base_passenger_fare < 0,2561,0.01220239625330688
+Uber and Lyft,driver_pay < 0,5,2.3823499127893166e-05
+Uber and Lyft,dropped (any of the above),1012678,4.82510668996732

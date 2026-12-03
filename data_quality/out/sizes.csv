@@ -1,0 +1,11 @@
+layer,table,rows,bytes_on_disk,uncompressed_bytes,rows_in_run_records
+raw,"yellow taxi, 33 monthly files",123471721,2101801510,3279304140.0,
+raw,"Uber and Lyft (HVFHV), 33 monthly files",672234524,16328136266,19935031356.0,
+silver,silver/night_trips,43283150,1408243070,,43283150.0
+silver,silver/trips_sample,15139794,569014204,,15139794.0
+gold,gold/group_hour_waits,3564,128896,,3564.0
+gold,gold/nightlife_zones,265,12404,,
+gold,gold/pickup_hour_totals,298156,1405777,,298156.0
+gold,gold/route_hour_prices,14027929,229459662,,14027929.0
+gold,gold/zone_hour_waits,277201,4586383,,277201.0
+live,live/zone_stats,11482,697938,,
