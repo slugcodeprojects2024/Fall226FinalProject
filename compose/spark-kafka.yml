@@ -1,5 +1,5 @@
 # Spark standalone cluster for Part A: one master, two workers and a history
-# server. Kafka joins this file in branch a/streaming. Part C's main
+# server, plus one Kafka broker for the streaming replay. Part C's main
 # docker-compose.yml includes this file; until it exists, run this one alone:
 #   docker compose -f compose/spark-kafka.yml up -d --build
 # Relative paths below are relative to this compose/ folder.
@@ -54,3 +54,29 @@ services:
     ports:
       - "18080:18080"           # finished jobs, for screenshots
     depends_on: [spark-master]
+
+  # One Kafka broker in KRaft mode (no ZooKeeper) for the streaming replay.
+  # Spark jobs reach it as kafka:9092; the producer on your machine uses localhost:9094.
+  kafka:
+    image: apache/kafka:4.3.2
+    hostname: kafka
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      # A single broker, so every internal topic keeps one copy.
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_SHARE_COORDINATOR_STATE_TOPIC_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_HEAP_OPTS: -Xmx512m -Xms512m
+    ports:
+      - "9094:9094"             # the producer on your machine
