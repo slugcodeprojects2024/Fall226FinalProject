@@ -33,11 +33,14 @@ You need Docker Desktop (with WSL integration if you use WSL) and the shared dat
    unzip -o ~/Downloads/lastcall_2026-H1.zip 'data/*'
    unzip -o ~/Downloads/lastcall_2026-Q3.zip 'data/*'
    unzip -o ~/Downloads/LastCallModels.zip -d data
+   unzip -o ~/Downloads/LastCallMLflow.zip -d data
    ```
-   `'data/*'` extracts only the tables: every Part A zip also carries older copies of `contracts/README.md` and `contracts/zone_groups.md`, which must not replace the repo's. Skip `lastcall_2024-06.zip`, the June 2024 test share, which `lastcall_2024.zip` replaces. You should now have `data/gold/`, `data/silver/` and `data/models/`, and no `data/data/`.
+   `LastCallMLflow.zip` holds the MLflow runs and registry, so http://localhost:5000 shows the experiment `nyc_last_call_models`; without it MLflow starts empty. `'data/*'` extracts only the tables: every Part A zip also carries older copies of `contracts/README.md` and `contracts/zone_groups.md`, which must not replace the repo's. Skip `lastcall_2024-06.zip`, the June 2024 test share, which `lastcall_2024.zip` replaces. You should now have `data/gold/`, `data/silver/` and `data/models/`, and no `data/data/`.
 3. `make up`
 4. Open http://localhost:8501 (the app), http://localhost:8000/docs (the API) and http://localhost:5000 (MLflow).
 5. `make down` stops everything.
+
+On a Mac, if `make up` stops with `ports are not available: ... 0.0.0.0:5000 ... address already in use`, macOS's AirPlay Receiver is using port 5000. Turn it off in System Settings → General → AirDrop & Handoff → AirPlay Receiver, then run `make up` again.
 
 The first `make up` builds three images and takes 10 to 15 minutes. After that it takes seconds. `make up` starts only MLflow, the API and the UI. The Spark and Kafka cluster is separate and heavy, and starts only with the steps below.
 
