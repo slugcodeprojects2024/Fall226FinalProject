@@ -31,5 +31,5 @@ python insights/q2_cab_or_app/q2_cab_vs_app.py --data-dir data
 ## Key results
 
 - In bar-heavy zones on Friday and Saturday nights the yellow cab is cheaper than both apps at the median in every night hour: by about $2 to $5 against Lyft and $3 to $7 against Uber (distance adjusted). The gap is largest at midnight ($5.41 against Lyft, $7.11 against Uber).
-- The cab is cheaper in about 74% to 88% of cells, depending on the hour and the app.
+- In those hours, the cab is cheaper for about 74% to 88% of the trips in compared cells, depending on the hour and the app.
 - Cabs are scarce outside Manhattan: 11 of the 22 bar-heavy zones (all in Brooklyn and Queens) have a cab share under 10% on Friday and Saturday nights, against 19% to 41% in the Manhattan zones.
