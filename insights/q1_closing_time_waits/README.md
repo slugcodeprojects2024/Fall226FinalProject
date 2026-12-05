@@ -31,6 +31,6 @@ python insights/q1_closing_time_waits/q1_closing_time_waits.py --data-dir data
 
 ## Key results
 
-- In bar-heavy zones, Uber's median wait on Friday and Saturday nights is 5.2 minutes for a 2 am request, against 4.0 minutes on weeknights. Almost all of the difference is the car arriving (4.3 vs 3.0 minutes); boarding stays at about 0.7 minutes.
-- Uber wheelchair requests in bar-heavy zones on Friday and Saturday nights wait about 7.4 to 8.5 minutes at the median, roughly 2 to 3.5 minutes longer than other requests, and the gap does not widen at closing time.
+- In bar-heavy zones, Uber's median wait on Friday and Saturday nights is 4.8 minutes for a 1 am request, against 3.6 minutes on weeknights. Almost all of the difference is the car arriving (3.8 vs 2.6 minutes); boarding stays at about 0.7 minutes.
+- Uber wheelchair requests in bar-heavy zones on Friday and Saturday nights wait about 7.4 to 8.5 minutes at the median, 2.1 to 3.5 minutes longer than other requests at every hour from 10 pm to 3 am, and the gap does not widen at closing time.
 - We do not report how often wheelchair requests get an accessible car: the TLC files only hold completed trips, so that rate is 100% by construction.
